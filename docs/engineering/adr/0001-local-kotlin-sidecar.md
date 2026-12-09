@@ -4,7 +4,7 @@
 
 ## Context
 
-*Heroes' Vow: Three Kingdoms* runs on Unity IL2CPP + BepInEx 6 and consumes 9–16 GB Commit on a 16 GB RAM PC. Embedding `SocialEngine`, AI memory storage, and rich UI inside the C# BepInEx DLL causes slow iteration (requires full game exit to reload), `TKUIKit` UI constraints, and unreliable `Save*.dat` persistence. We also want to own the mod's core business logic in clean, strongly-typed Kotlin—a stack (Android/KMP) the maintainers already know well—while sharing models with `hero-ai-dashboard` and keeping RAM overhead minimal.
+*Heroes' Vow: Three Kingdoms* runs on Unity IL2CPP + BepInEx 6 and has a heavy memory footprint on typical 16 GB RAM player machines. Embedding `SocialEngine`, AI memory storage, and rich UI inside the C# BepInEx DLL causes slow iteration (requires full game exit to reload), `TKUIKit` UI constraints, and unreliable `Save*.dat` persistence. We also want to own the mod's core business logic in clean, strongly-typed Kotlin—a stack (Android/KMP) the maintainers already know well—while sharing models with `hero-ai-dashboard` and keeping RAM overhead minimal.
 
 ## Decision
 

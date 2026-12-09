@@ -11,9 +11,9 @@ flowchart LR
     UI["hero-ai-dashboard (Compose Multiplatform)\nOn-demand desktop / web UI"]
     LLM["Optional Local/Remote LLM\nOllama / DeepSeek / Qwen"]
 
-    Game -- "HTTP POST (async, non-blocking)\n/session/sync, /events/batch" --> Server
-    Game <-- "HTTP GET /inbox" --> Server
-    UI <-- "HTTP REST + WebSocket /ws/live" --> Server
+    Game -- "Async HTTP (non-blocking)\nSession sync & event batches" --> Server
+    Game <-- "HTTP polling\nQueued in-game commands" --> Server
+    UI <-- "REST + WebSocket\nLive state & config" --> Server
     Server -. "Optional async completion\n(Offline fallback)" .-> LLM
 ```
 
@@ -21,7 +21,7 @@ flowchart LR
 
 | Component | Owns | Does NOT Own |
 |---|---|---|
-| `game-bridge` | IL2CPP/Harmony hooks, non-blocking HTTP client, applying in-game commands (`favor`, `sworn sibling`, `couple`, toast/popup), sync-critical local hooks | Social formulas, AI memory DB, suggestion logic, rich UI |
+| `game-bridge` | IL2CPP/Harmony hooks, non-blocking HTTP client, applying in-game state & UI commands, sync-critical local hooks | Social formulas, AI memory DB, suggestion logic, rich UI |
 | `hero-ai-contract` | Wire DTOs (`@Serializable`), exported golden JSON fixtures, cross-repo engineering docs | Runtime HTTP/DB/UI dependencies |
 | `hero-ai-server` | `SocialEngine`, `MindEngine`, Room 3 (`memory.db`), campaign/rewind isolation, optional Rust `UniFFI` compute & LLM calls | Unity/IL2CPP proxies or game assets |
 | `hero-ai-dashboard` | On-demand visual inspection of hero memories, hierarchy chain, and server config | Direct access to `Save*.dat` or game memory |

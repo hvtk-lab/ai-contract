@@ -3,9 +3,8 @@
 *Repository-specific instructions for `hvtk-lab/hero-ai-contract` only.*
 
 ## 1. Governance & Context
-1. **Global Agent Rules**: `~/.gemini/config/AGENTS.md`
-2. **Org Constitution & Workflow**: `hvtk-lab/.github` ([`CONSTITUTION.md`](https://github.com/hvtk-lab/.github/blob/main/CONSTITUTION.md), [`WORKFLOW.md`](https://github.com/hvtk-lab/.github/blob/main/WORKFLOW.md))
-3. **Hero AI Suite Doc Map**: [`docs/README.md`](docs/README.md)
+1. **Org Constitution & Workflow**: `hvtk-lab/.github` ([`CONSTITUTION.md`](https://github.com/hvtk-lab/.github/blob/main/CONSTITUTION.md), [`WORKFLOW.md`](https://github.com/hvtk-lab/.github/blob/main/WORKFLOW.md))
+2. **Hero AI Suite Doc Map**: [`docs/README.md`](docs/README.md)
 
 ## 2. Boundary Invariants (`hero-ai-contract`)
 - **Pure Kotlin Multiplatform + `kotlinx.serialization` only**: zero framework leakage (no Ktor, Room, Compose, Android, Unity, or `java.*` calls in common code).

@@ -8,14 +8,13 @@ Documentation index for the **Hero AI Suite** (`hero-ai-contract`, `hero-ai-serv
 
 | # | Question | Lives in |
 |---|---|---|
-| 1 | How do I work with AI & Git safety rules? | `~/.gemini/config/AGENTS.md` (global) |
-| 2 | Why does HVTK Lab exist & how do PRs/Issues work? | [`hvtk-lab/.github`](https://github.com/hvtk-lab/.github) (`CONSTITUTION.md`, `WORKFLOW.md`) |
-| 3 | What must an agent know before editing this repo? | `<repo>/AGENTS.md` |
-| 4 | How is the Hero AI system structured end-to-end? | [`architecture/system-overview.md`](./architecture/system-overview.md) |
-| 5 | What is on the wire (DTOs & golden fixtures)? | `hero-ai-contract` Kotlin modules + exported JSON fixtures |
-| 6 | Why was a single technical decision made? | [`engineering/adr/`](./engineering/adr/) |
-| 7 | How is a specific subsystem designed technically? | [`engineering/technical-designs/`](./engineering/technical-designs/) |
-| 8 | What are we building now / next? | GitHub Issues in `hero-ai-contract` (cross-repo) or each repo |
+| 1 | Why does HVTK Lab exist & how do PRs/Issues work? | [`hvtk-lab/.github`](https://github.com/hvtk-lab/.github) (`CONSTITUTION.md`, `WORKFLOW.md`) |
+| 2 | What must an agent know before editing this repo? | `<repo>/AGENTS.md` |
+| 3 | How is the Hero AI system structured end-to-end? | [`architecture/system-overview.md`](./architecture/system-overview.md) |
+| 4 | What is on the wire (DTOs & golden fixtures)? | `hero-ai-contract` Kotlin modules + exported JSON fixtures |
+| 5 | Why was a single technical decision made? | [`engineering/adr/`](./engineering/adr/) |
+| 6 | How is a specific subsystem designed technically? | [`engineering/technical-designs/`](./engineering/technical-designs/) |
+| 7 | What are we building now / next? | GitHub Issues in `hero-ai-contract` (cross-repo) or each repo |
 
 ## 1. Repositories in the Hero AI Suite
 
