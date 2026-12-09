@@ -3,53 +3,23 @@ public final class io/github/hvtklab/heroai/contract/ContractJsonKt {
 	public static final fun getContractJsonPretty ()Lkotlinx/serialization/json/Json;
 }
 
-public final class io/github/hvtklab/heroai/contract/common/CampaignKey {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/CampaignKey$Companion;
-	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/CampaignKey;
-	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
-	public fun equals (Ljava/lang/Object;)Z
-	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
-	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
-	public final fun getValue ()Ljava/lang/String;
-	public fun hashCode ()I
-	public static fun hashCode-impl (Ljava/lang/String;)I
-	public fun toString ()Ljava/lang/String;
-	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
-	public final synthetic fun unbox-impl ()Ljava/lang/String;
-}
-
-public final synthetic class io/github/hvtklab/heroai/contract/common/CampaignKey$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/CampaignKey$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun deserialize-6QsV5aI (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public final fun serialize-dJOCJGM (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/CampaignKey$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
 public final class io/github/hvtklab/heroai/contract/common/CampaignRef {
 	public static final field Companion Lio/github/hvtklab/heroai/contract/common/CampaignRef$Companion;
 	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1-aycXZNM ()Ljava/lang/String;
-	public final fun component2-Qlg-yZM ()Ljava/lang/String;
+	public final fun component1-wklxklI ()Ljava/lang/String;
+	public final fun component2-BgrUlgw ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()I
 	public final fun component5 ()Ljava/lang/String;
-	public final fun copy-LyV8JOE (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Lio/github/hvtklab/heroai/contract/common/CampaignRef;
-	public static synthetic fun copy-LyV8JOE$default (Lio/github/hvtklab/heroai/contract/common/CampaignRef;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/CampaignRef;
+	public final fun copy-XKTQgpw (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Lio/github/hvtklab/heroai/contract/common/CampaignRef;
+	public static synthetic fun copy-XKTQgpw$default (Lio/github/hvtklab/heroai/contract/common/CampaignRef;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/CampaignRef;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getBirthYear ()I
 	public final fun getBranchId ()Ljava/lang/String;
-	public final fun getPlayerId-aycXZNM ()Ljava/lang/String;
+	public final fun getPlayerId-wklxklI ()Ljava/lang/String;
 	public final fun getPlayerName ()Ljava/lang/String;
-	public final fun getScenarioId-Qlg-yZM ()Ljava/lang/String;
+	public final fun getScenarioId-BgrUlgw ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -66,154 +36,6 @@ public final synthetic class io/github/hvtklab/heroai/contract/common/CampaignRe
 }
 
 public final class io/github/hvtklab/heroai/contract/common/CampaignRef$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/CityId {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/CityId$Companion;
-	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/CityId;
-	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
-	public fun equals (Ljava/lang/Object;)Z
-	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
-	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
-	public final fun getValue ()Ljava/lang/String;
-	public fun hashCode ()I
-	public static fun hashCode-impl (Ljava/lang/String;)I
-	public fun toString ()Ljava/lang/String;
-	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
-	public final synthetic fun unbox-impl ()Ljava/lang/String;
-}
-
-public final synthetic class io/github/hvtklab/heroai/contract/common/CityId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/CityId$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun deserialize-bfzJJz8 (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public final fun serialize-Tngizxo (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/CityId$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/CityParam : io/github/hvtklab/heroai/contract/common/LocalizedParam {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/CityParam$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1-W0csBhw ()Ljava/lang/String;
-	public final fun component2 ()Ljava/lang/String;
-	public final fun copy-STshnzI (Ljava/lang/String;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/CityParam;
-	public static synthetic fun copy-STshnzI$default (Lio/github/hvtklab/heroai/contract/common/CityParam;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/CityParam;
-	public fun equals (Ljava/lang/Object;)Z
-	public final fun getCityId-W0csBhw ()Ljava/lang/String;
-	public final fun getFallbackName ()Ljava/lang/String;
-	public fun hashCode ()I
-	public fun toString ()Ljava/lang/String;
-}
-
-public final synthetic class io/github/hvtklab/heroai/contract/common/CityParam$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/CityParam$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/CityParam;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/CityParam;)V
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/CityParam$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/CommandId {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/CommandId$Companion;
-	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/CommandId;
-	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
-	public fun equals (Ljava/lang/Object;)Z
-	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
-	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
-	public final fun getValue ()Ljava/lang/String;
-	public fun hashCode ()I
-	public static fun hashCode-impl (Ljava/lang/String;)I
-	public fun toString ()Ljava/lang/String;
-	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
-	public final synthetic fun unbox-impl ()Ljava/lang/String;
-}
-
-public final synthetic class io/github/hvtklab/heroai/contract/common/CommandId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/CommandId$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun deserialize-1UPOCLs (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public final fun serialize-f9xTzOg (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/CommandId$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/FactionId {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/FactionId$Companion;
-	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/FactionId;
-	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
-	public fun equals (Ljava/lang/Object;)Z
-	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
-	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
-	public final fun getValue ()Ljava/lang/String;
-	public fun hashCode ()I
-	public static fun hashCode-impl (Ljava/lang/String;)I
-	public fun toString ()Ljava/lang/String;
-	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
-	public final synthetic fun unbox-impl ()Ljava/lang/String;
-}
-
-public final synthetic class io/github/hvtklab/heroai/contract/common/FactionId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/FactionId$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun deserialize-GZyXdPs (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public final fun serialize-x5t_dfA (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/FactionId$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/FactionParam : io/github/hvtklab/heroai/contract/common/LocalizedParam {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/FactionParam$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1-7rBKJgk ()Ljava/lang/String;
-	public final fun component2 ()Ljava/lang/String;
-	public final fun copy-l5tXaKE (Ljava/lang/String;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/FactionParam;
-	public static synthetic fun copy-l5tXaKE$default (Lio/github/hvtklab/heroai/contract/common/FactionParam;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/FactionParam;
-	public fun equals (Ljava/lang/Object;)Z
-	public final fun getFactionId-7rBKJgk ()Ljava/lang/String;
-	public final fun getFallbackName ()Ljava/lang/String;
-	public fun hashCode ()I
-	public fun toString ()Ljava/lang/String;
-}
-
-public final synthetic class io/github/hvtklab/heroai/contract/common/FactionParam$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/FactionParam$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/FactionParam;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/FactionParam;)V
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/FactionParam$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -249,77 +71,18 @@ public final class io/github/hvtklab/heroai/contract/common/GameDate$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
-public final class io/github/hvtklab/heroai/contract/common/HeroId {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/HeroId$Companion;
-	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/HeroId;
-	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
-	public fun equals (Ljava/lang/Object;)Z
-	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
-	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
-	public final fun getValue ()Ljava/lang/String;
-	public fun hashCode ()I
-	public static fun hashCode-impl (Ljava/lang/String;)I
-	public fun toString ()Ljava/lang/String;
-	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
-	public final synthetic fun unbox-impl ()Ljava/lang/String;
-}
-
-public final synthetic class io/github/hvtklab/heroai/contract/common/HeroId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/HeroId$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun deserialize-dV_eaIc (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public final fun serialize-3FmfzbQ (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/HeroId$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/HeroParam : io/github/hvtklab/heroai/contract/common/LocalizedParam {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/HeroParam$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1-aycXZNM ()Ljava/lang/String;
-	public final fun component2 ()Ljava/lang/String;
-	public final fun copy-yburGLQ (Ljava/lang/String;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/HeroParam;
-	public static synthetic fun copy-yburGLQ$default (Lio/github/hvtklab/heroai/contract/common/HeroParam;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/HeroParam;
-	public fun equals (Ljava/lang/Object;)Z
-	public final fun getFallbackName ()Ljava/lang/String;
-	public final fun getHeroId-aycXZNM ()Ljava/lang/String;
-	public fun hashCode ()I
-	public fun toString ()Ljava/lang/String;
-}
-
-public final synthetic class io/github/hvtklab/heroai/contract/common/HeroParam$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/HeroParam$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/HeroParam;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/HeroParam;)V
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/HeroParam$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
 public final class io/github/hvtklab/heroai/contract/common/HeroRef {
 	public static final field Companion Lio/github/hvtklab/heroai/contract/common/HeroRef$Companion;
 	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1-aycXZNM ()Ljava/lang/String;
+	public final fun component1-wklxklI ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/String;
-	public final fun component3-SWaZVTc ()Ljava/lang/String;
-	public final fun copy-WlAAOiM (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/HeroRef;
-	public static synthetic fun copy-WlAAOiM$default (Lio/github/hvtklab/heroai/contract/common/HeroRef;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/HeroRef;
+	public final fun component3-RDsQf6o ()Ljava/lang/String;
+	public final fun copy-QNfb-bE (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/HeroRef;
+	public static synthetic fun copy-QNfb-bE$default (Lio/github/hvtklab/heroai/contract/common/HeroRef;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/HeroRef;
 	public fun equals (Ljava/lang/Object;)Z
-	public final fun getFactionId-SWaZVTc ()Ljava/lang/String;
-	public final fun getHeroId-aycXZNM ()Ljava/lang/String;
+	public final fun getFactionId-RDsQf6o ()Ljava/lang/String;
+	public final fun getHeroId-wklxklI ()Ljava/lang/String;
 	public final fun getName ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -359,23 +122,110 @@ public final class io/github/hvtklab/heroai/contract/common/HeroRelationType$Com
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
-public abstract interface class io/github/hvtklab/heroai/contract/common/LocalizedParam {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/LocalizedParam$Companion;
+public final class io/github/hvtklab/heroai/contract/common/i18n/CityParam : io/github/hvtklab/heroai/contract/common/i18n/LocalizedParam {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/i18n/CityParam$Companion;
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-orcPxBg ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy-xXL13_o (Ljava/lang/String;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/i18n/CityParam;
+	public static synthetic fun copy-xXL13_o$default (Lio/github/hvtklab/heroai/contract/common/i18n/CityParam;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/i18n/CityParam;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCityId-orcPxBg ()Ljava/lang/String;
+	public final fun getFallbackName ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
 }
 
-public final class io/github/hvtklab/heroai/contract/common/LocalizedParam$Companion {
+public final synthetic class io/github/hvtklab/heroai/contract/common/i18n/CityParam$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/i18n/CityParam$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/i18n/CityParam;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/i18n/CityParam;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/i18n/CityParam$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
-public final class io/github/hvtklab/heroai/contract/common/LocalizedText {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/LocalizedText$Companion;
+public final class io/github/hvtklab/heroai/contract/common/i18n/FactionParam : io/github/hvtklab/heroai/contract/common/i18n/LocalizedParam {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/i18n/FactionParam$Companion;
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-r9GXM7g ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy-GQXYABs (Ljava/lang/String;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/i18n/FactionParam;
+	public static synthetic fun copy-GQXYABs$default (Lio/github/hvtklab/heroai/contract/common/i18n/FactionParam;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/i18n/FactionParam;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFactionId-r9GXM7g ()Ljava/lang/String;
+	public final fun getFallbackName ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/i18n/FactionParam$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/i18n/FactionParam$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/i18n/FactionParam;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/i18n/FactionParam;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/i18n/FactionParam$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/i18n/HeroParam : io/github/hvtklab/heroai/contract/common/i18n/LocalizedParam {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/i18n/HeroParam$Companion;
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-wklxklI ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy-yVXVOTI (Ljava/lang/String;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/i18n/HeroParam;
+	public static synthetic fun copy-yVXVOTI$default (Lio/github/hvtklab/heroai/contract/common/i18n/HeroParam;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/i18n/HeroParam;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFallbackName ()Ljava/lang/String;
+	public final fun getHeroId-wklxklI ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/i18n/HeroParam$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/i18n/HeroParam$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/i18n/HeroParam;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/i18n/HeroParam;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/i18n/HeroParam$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public abstract interface class io/github/hvtklab/heroai/contract/common/i18n/LocalizedParam {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/i18n/LocalizedParam$Companion;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/i18n/LocalizedParam$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/i18n/LocalizedText {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/i18n/LocalizedText$Companion;
 	public fun <init> (Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)V
 	public synthetic fun <init> (Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/util/Map;
 	public final fun component3 ()Ljava/lang/String;
-	public final fun copy (Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/LocalizedText;
-	public static synthetic fun copy$default (Lio/github/hvtklab/heroai/contract/common/LocalizedText;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/LocalizedText;
+	public final fun copy (Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/i18n/LocalizedText;
+	public static synthetic fun copy$default (Lio/github/hvtklab/heroai/contract/common/i18n/LocalizedText;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/i18n/LocalizedText;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getFallbackText ()Ljava/lang/String;
 	public final fun getParams ()Ljava/util/Map;
@@ -384,105 +234,255 @@ public final class io/github/hvtklab/heroai/contract/common/LocalizedText {
 	public fun toString ()Ljava/lang/String;
 }
 
-public final synthetic class io/github/hvtklab/heroai/contract/common/LocalizedText$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/LocalizedText$$serializer;
+public final synthetic class io/github/hvtklab/heroai/contract/common/i18n/LocalizedText$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/i18n/LocalizedText$$serializer;
 	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/LocalizedText;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/i18n/LocalizedText;
 	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
 	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/LocalizedText;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/i18n/LocalizedText;)V
 	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
 	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
 }
 
-public final class io/github/hvtklab/heroai/contract/common/LocalizedText$Companion {
+public final class io/github/hvtklab/heroai/contract/common/i18n/LocalizedText$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
-public final class io/github/hvtklab/heroai/contract/common/ProvinceId {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/ProvinceId$Companion;
-	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/ProvinceId;
-	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
-	public fun equals (Ljava/lang/Object;)Z
-	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
-	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
-	public final fun getValue ()Ljava/lang/String;
-	public fun hashCode ()I
-	public static fun hashCode-impl (Ljava/lang/String;)I
-	public fun toString ()Ljava/lang/String;
-	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
-	public final synthetic fun unbox-impl ()Ljava/lang/String;
-}
-
-public final synthetic class io/github/hvtklab/heroai/contract/common/ProvinceId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/ProvinceId$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun deserialize-EX9zuqU (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public final fun serialize-UinSv4U (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/ProvinceId$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/ScenarioId {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/ScenarioId$Companion;
-	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/ScenarioId;
-	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
-	public fun equals (Ljava/lang/Object;)Z
-	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
-	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
-	public final fun getValue ()Ljava/lang/String;
-	public fun hashCode ()I
-	public static fun hashCode-impl (Ljava/lang/String;)I
-	public fun toString ()Ljava/lang/String;
-	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
-	public final synthetic fun unbox-impl ()Ljava/lang/String;
-}
-
-public final synthetic class io/github/hvtklab/heroai/contract/common/ScenarioId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/ScenarioId$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun deserialize-rHEG0P8 (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public final fun serialize-3ywv9Nw (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/ScenarioId$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/github/hvtklab/heroai/contract/common/TextParam : io/github/hvtklab/heroai/contract/common/LocalizedParam {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/common/TextParam$Companion;
+public final class io/github/hvtklab/heroai/contract/common/i18n/TextParam : io/github/hvtklab/heroai/contract/common/i18n/LocalizedParam {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/i18n/TextParam$Companion;
 	public fun <init> (Ljava/lang/String;)V
 	public final fun component1 ()Ljava/lang/String;
-	public final fun copy (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/TextParam;
-	public static synthetic fun copy$default (Lio/github/hvtklab/heroai/contract/common/TextParam;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/TextParam;
+	public final fun copy (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/i18n/TextParam;
+	public static synthetic fun copy$default (Lio/github/hvtklab/heroai/contract/common/i18n/TextParam;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/i18n/TextParam;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getValue ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
 
-public final synthetic class io/github/hvtklab/heroai/contract/common/TextParam$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/TextParam$$serializer;
+public final synthetic class io/github/hvtklab/heroai/contract/common/i18n/TextParam$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/i18n/TextParam$$serializer;
 	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/TextParam;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/i18n/TextParam;
 	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
 	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/TextParam;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/i18n/TextParam;)V
 	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
 	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
 }
 
-public final class io/github/hvtklab/heroai/contract/common/TextParam$Companion {
+public final class io/github/hvtklab/heroai/contract/common/i18n/TextParam$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/CampaignKey {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/id/CampaignKey$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/id/CampaignKey;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/id/CampaignKey$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/id/CampaignKey$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-E9D8fy0 (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize-TSGBUew (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/CampaignKey$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/CityId {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/id/CityId$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/id/CityId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/id/CityId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/id/CityId$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-oRe0Qxk (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize-CW-oSOQ (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/CityId$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/CommandId {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/id/CommandId$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/id/CommandId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/id/CommandId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/id/CommandId$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-jNoCnOU (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize-XBC6WrU (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/CommandId$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/FactionId {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/id/FactionId$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/id/FactionId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/id/FactionId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/id/FactionId$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-48nNnAI (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize-QBZyGiI (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/FactionId$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/HeroId {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/id/HeroId$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/id/HeroId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/id/HeroId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/id/HeroId$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-XkSKUQs (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize-IJDJbGk (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/HeroId$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/ProvinceId {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/id/ProvinceId$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/id/ProvinceId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/id/ProvinceId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/id/ProvinceId$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-ilp8GeU (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize-dvqRKg8 (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/ProvinceId$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/ScenarioId {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/id/ScenarioId$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/id/ScenarioId;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/id/ScenarioId$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/id/ScenarioId$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-YraPPB8 (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize-kyT8slw (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/id/ScenarioId$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 

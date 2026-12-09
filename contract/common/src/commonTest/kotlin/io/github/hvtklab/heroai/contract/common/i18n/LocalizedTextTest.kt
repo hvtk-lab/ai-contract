@@ -1,6 +1,9 @@
-package io.github.hvtklab.heroai.contract.common
+package io.github.hvtklab.heroai.contract.common.i18n
 
 import io.github.hvtklab.heroai.contract.ContractJson
+import io.github.hvtklab.heroai.contract.common.id.CityId
+import io.github.hvtklab.heroai.contract.common.id.FactionId
+import io.github.hvtklab.heroai.contract.common.id.HeroId
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue

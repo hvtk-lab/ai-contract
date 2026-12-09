@@ -1,11 +1,11 @@
 package io.github.hvtklab.heroai.contract.dashboard
 
 import io.github.hvtklab.heroai.contract.ContractJson
-import io.github.hvtklab.heroai.contract.common.CampaignKey
 import io.github.hvtklab.heroai.contract.common.CampaignRef
 import io.github.hvtklab.heroai.contract.common.GameDate
-import io.github.hvtklab.heroai.contract.common.HeroId
-import io.github.hvtklab.heroai.contract.common.ScenarioId
+import io.github.hvtklab.heroai.contract.common.id.CampaignKey
+import io.github.hvtklab.heroai.contract.common.id.HeroId
+import io.github.hvtklab.heroai.contract.common.id.ScenarioId
 import kotlin.test.Test
 import kotlin.test.assertEquals
 

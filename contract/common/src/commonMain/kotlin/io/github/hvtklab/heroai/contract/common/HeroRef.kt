@@ -1,5 +1,7 @@
 package io.github.hvtklab.heroai.contract.common
 
+import io.github.hvtklab.heroai.contract.common.id.FactionId
+import io.github.hvtklab.heroai.contract.common.id.HeroId
 import kotlinx.serialization.Serializable
 
 @Serializable
