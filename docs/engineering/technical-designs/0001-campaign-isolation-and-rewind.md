@@ -1,0 +1,41 @@
+# Technical Design: Campaign Isolation and Save/Load Rewind
+
+- ADR: [ADR-0001](../adr/0001-local-kotlin-sidecar.md)
+- Status: **Proposed**
+
+## Summary
+
+Defines how `hero-ai-server` stores hero memories and social state in an independent SQLite database (`memory.db`), isolates separate player campaigns (e.g., Liu Bei vs. Cao Cao), and rewinds future records when the player loads an older save.
+
+## Current State
+
+`AISocial v1.4.2` writes JSON snapshots to `BepInEx\config\AISocial_snaps\<PlayerId>.json`. Switching characters separates files by `PlayerId`, but two campaigns using the same hero ID collide, and loading an older save leaves future timestamps in memory until overwritten.
+
+## Proposed Design
+
+### 1. Storage Location
+- Independent SQLite file (Room 3 + `BundledSQLiteDriver`, WAL mode):
+  `%LOCALAPPDATA%\AISocialSidecar\data\memory.db`
+- Kept completely outside `SaveData` and Steam game folders.
+
+### 2. Two-Level Campaign Identity
+- **Level 1 (`player_id`)**: Game character ID (`GNBJMIDPNMF`, e.g., Liu Bei vs. Cao Cao, or custom `NWJ0`).
+- **Level 2 (`campaign_key`)**: Deterministic key derived from `sha256(player_id | player_name | birth_year)` (with optional manual branch ID in Dashboard if two saves share all three).
+- All memory, pair, and suggestion rows carry `campaign_key` as part of their partition scope.
+
+### 3. Timeline Rewind (`Soft-Revert`)
+- Every time-bound row stores `game_day = year * 360 + month * 30 + day` and `is_reverted INTEGER NOT NULL DEFAULT 0`.
+- On `POST /api/v1/session/sync`, if `payload.game_day < campaign.last_seen_day`:
+  - Inside a single Room transaction: mark `is_reverted = 1` for all rows in that `campaign_key` where `game_day > payload.game_day`, then update `campaign.last_seen_day = payload.game_day`.
+- All AI queries, `@Fts5` searches, and Dashboard feeds filter `WHERE is_reverted = 0`.
+
+## Migration and Rollout
+- Phase 1 starts with a clean `memory.db` schema; legacy `v1.4.2` JSON files remain untouched in `BepInEx\config\AISocial_snaps\`.
+
+## Testing and Verification
+- **Campaign Isolation Test**: Ingest events for `player_id = WJ10011` and `WJ10001`; assert queries for one never return rows from the other.
+- **Same-Hero Collision Test**: Ingest events for two `NWJ0` campaigns with different names/birth years; assert distinct `campaign_key` partitions.
+- **Rewind Test**: Ingest rows at day `100` and `180`, send `session/sync` at day `120`; assert day `180` rows flip to `is_reverted = 1` and are excluded from active queries and `@Fts5` search.
+
+## Open Technical Questions
+- Should `hero-ai-server` prune `is_reverted = 1` rows older than N days to bound DB size, or retain all until manually cleared in Dashboard?
