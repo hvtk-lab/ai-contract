@@ -1,23 +1,21 @@
 public final class io/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand : io/github/hvtklab/heroai/contract/bridge/command/BridgeCommand {
 	public static final field Companion Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/github/hvtklab/heroai/contract/common/HeroPair;IIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/github/hvtklab/heroai/contract/common/HeroPair;IIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-JMVCCy4 ()Ljava/lang/String;
-	public final fun component2-wklxklI ()Ljava/lang/String;
-	public final fun component3-wklxklI ()Ljava/lang/String;
+	public final fun component2 ()Lio/github/hvtklab/heroai/contract/common/HeroPair;
+	public final fun component3 ()I
 	public final fun component4 ()I
 	public final fun component5 ()I
 	public final fun component6 ()I
-	public final fun component7 ()I
-	public final fun copy-yd61oRQ (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IIII)Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;
-	public static synthetic fun copy-yd61oRQ$default (Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IIIIILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;
+	public final fun copy-px0xPAM (Ljava/lang/String;Lio/github/hvtklab/heroai/contract/common/HeroPair;IIII)Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;
+	public static synthetic fun copy-px0xPAM$default (Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;Ljava/lang/String;Lio/github/hvtklab/heroai/contract/common/HeroPair;IIIIILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getApprovalDelta ()I
 	public fun getCommandId-JMVCCy4 ()Ljava/lang/String;
 	public final fun getFavorDelta ()I
 	public final fun getGratitudeDelta ()I
-	public final fun getHeroA-wklxklI ()Ljava/lang/String;
-	public final fun getHeroB-wklxklI ()Ljava/lang/String;
+	public final fun getPair ()Lio/github/hvtklab/heroai/contract/common/HeroPair;
 	public final fun getRespectDelta ()I
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -161,17 +159,15 @@ public final class io/github/hvtklab/heroai/contract/bridge/command/PromptPlayer
 
 public final class io/github/hvtklab/heroai/contract/bridge/command/SetRelationCommand : io/github/hvtklab/heroai/contract/bridge/command/BridgeCommand {
 	public static final field Companion Lio/github/hvtklab/heroai/contract/bridge/command/SetRelationCommand$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/hvtklab/heroai/contract/common/HeroRelationType;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/github/hvtklab/heroai/contract/common/HeroPair;Lio/github/hvtklab/heroai/contract/common/HeroRelationType;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-JMVCCy4 ()Ljava/lang/String;
-	public final fun component2-wklxklI ()Ljava/lang/String;
-	public final fun component3-wklxklI ()Ljava/lang/String;
-	public final fun component4 ()Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
-	public final fun copy-1X6WeaA (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/hvtklab/heroai/contract/common/HeroRelationType;)Lio/github/hvtklab/heroai/contract/bridge/command/SetRelationCommand;
-	public static synthetic fun copy-1X6WeaA$default (Lio/github/hvtklab/heroai/contract/bridge/command/SetRelationCommand;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/hvtklab/heroai/contract/common/HeroRelationType;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/command/SetRelationCommand;
+	public final fun component2 ()Lio/github/hvtklab/heroai/contract/common/HeroPair;
+	public final fun component3 ()Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
+	public final fun copy-Pde72qw (Ljava/lang/String;Lio/github/hvtklab/heroai/contract/common/HeroPair;Lio/github/hvtklab/heroai/contract/common/HeroRelationType;)Lio/github/hvtklab/heroai/contract/bridge/command/SetRelationCommand;
+	public static synthetic fun copy-Pde72qw$default (Lio/github/hvtklab/heroai/contract/bridge/command/SetRelationCommand;Ljava/lang/String;Lio/github/hvtklab/heroai/contract/common/HeroPair;Lio/github/hvtklab/heroai/contract/common/HeroRelationType;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/command/SetRelationCommand;
 	public fun equals (Ljava/lang/Object;)Z
 	public fun getCommandId-JMVCCy4 ()Ljava/lang/String;
-	public final fun getHeroA-wklxklI ()Ljava/lang/String;
-	public final fun getHeroB-wklxklI ()Ljava/lang/String;
+	public final fun getPair ()Lio/github/hvtklab/heroai/contract/common/HeroPair;
 	public final fun getRelationType ()Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;

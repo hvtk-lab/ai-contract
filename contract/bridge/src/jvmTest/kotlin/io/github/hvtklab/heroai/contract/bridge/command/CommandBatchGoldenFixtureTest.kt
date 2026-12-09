@@ -2,6 +2,7 @@ package io.github.hvtklab.heroai.contract.bridge.command
 
 import io.github.hvtklab.heroai.contract.ContractJsonPretty
 import io.github.hvtklab.heroai.contract.bridge.GoldenFixtureAssertions.assertMatchesGoldenFixture
+import io.github.hvtklab.heroai.contract.common.HeroPair
 import io.github.hvtklab.heroai.contract.common.HeroRelationType
 import io.github.hvtklab.heroai.contract.common.i18n.CityParam
 import io.github.hvtklab.heroai.contract.common.i18n.HeroParam
@@ -22,8 +23,7 @@ class CommandBatchGoldenFixtureTest {
             commands = listOf(
                 AdjustRelationMetricsCommand(
                     commandId = CommandId("cmd_001"),
-                    heroA = HeroId("hero_liubei"),
-                    heroB = HeroId("hero_guanyu"),
+                    pair = HeroPair.of(HeroId("hero_liubei"), HeroId("hero_guanyu")),
                     favorDelta = 5,
                     respectDelta = 3,
                     gratitudeDelta = 1,
@@ -31,8 +31,7 @@ class CommandBatchGoldenFixtureTest {
                 ),
                 SetRelationCommand(
                     commandId = CommandId("cmd_002"),
-                    heroA = HeroId("hero_liubei"),
-                    heroB = HeroId("hero_guanyu"),
+                    pair = HeroPair.of(HeroId("hero_liubei"), HeroId("hero_guanyu")),
                     relationType = HeroRelationType.SWORN_SIBLING,
                 ),
                 ShowNotificationCommand(

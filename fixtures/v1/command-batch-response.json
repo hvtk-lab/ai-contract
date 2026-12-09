@@ -5,8 +5,10 @@
         {
             "type": "adjust_relation_metrics",
             "commandId": "cmd_001",
-            "heroA": "hero_liubei",
-            "heroB": "hero_guanyu",
+            "pair": {
+                "heroA": "hero_guanyu",
+                "heroB": "hero_liubei"
+            },
             "favorDelta": 5,
             "respectDelta": 3,
             "gratitudeDelta": 1,
@@ -15,8 +17,10 @@
         {
             "type": "set_relation",
             "commandId": "cmd_002",
-            "heroA": "hero_liubei",
-            "heroB": "hero_guanyu",
+            "pair": {
+                "heroA": "hero_guanyu",
+                "heroB": "hero_liubei"
+            },
             "relationType": "SWORN_SIBLING"
         },
         {
