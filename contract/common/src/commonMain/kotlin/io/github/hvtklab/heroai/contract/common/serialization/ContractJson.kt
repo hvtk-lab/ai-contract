@@ -1,4 +1,4 @@
-package io.github.hvtklab.heroai.contract.common
+package io.github.hvtklab.heroai.contract.common.serialization
 
 import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.json.Json

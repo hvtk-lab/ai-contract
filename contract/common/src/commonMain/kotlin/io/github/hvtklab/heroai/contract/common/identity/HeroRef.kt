@@ -1,4 +1,4 @@
-package io.github.hvtklab.heroai.contract.common
+package io.github.hvtklab.heroai.contract.common.identity
 
 import kotlinx.serialization.Serializable
 

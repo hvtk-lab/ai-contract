@@ -1,6 +1,6 @@
-package io.github.hvtklab.heroai.contract.dashboard
+package io.github.hvtklab.heroai.contract.dashboard.status
 
-import io.github.hvtklab.heroai.contract.common.GameDate
+import io.github.hvtklab.heroai.contract.common.time.GameDate
 import kotlinx.serialization.Serializable
 
 @Serializable

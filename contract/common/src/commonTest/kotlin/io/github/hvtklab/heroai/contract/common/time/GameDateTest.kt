@@ -1,4 +1,4 @@
-package io.github.hvtklab.heroai.contract.common
+package io.github.hvtklab.heroai.contract.common.time
 
 import kotlin.test.Test
 import kotlin.test.assertEquals

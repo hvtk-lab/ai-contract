@@ -1,7 +1,7 @@
-package io.github.hvtklab.heroai.contract.dashboard
+package io.github.hvtklab.heroai.contract.dashboard.status
 
-import io.github.hvtklab.heroai.contract.common.ContractJson
-import io.github.hvtklab.heroai.contract.common.GameDate
+import io.github.hvtklab.heroai.contract.common.serialization.ContractJson
+import io.github.hvtklab.heroai.contract.common.time.GameDate
 import kotlin.test.Test
 import kotlin.test.assertEquals
 

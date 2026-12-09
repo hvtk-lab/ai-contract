@@ -1,15 +1,15 @@
-package io.github.hvtklab.heroai.contract.bridge
+package io.github.hvtklab.heroai.contract.bridge.session
 
-import io.github.hvtklab.heroai.contract.common.CampaignIdentity
-import io.github.hvtklab.heroai.contract.common.ContractJsonPretty
-import io.github.hvtklab.heroai.contract.common.GameDate
-import io.github.hvtklab.heroai.contract.common.HeroRef
+import io.github.hvtklab.heroai.contract.common.identity.CampaignIdentity
+import io.github.hvtklab.heroai.contract.common.identity.HeroRef
+import io.github.hvtklab.heroai.contract.common.serialization.ContractJsonPretty
+import io.github.hvtklab.heroai.contract.common.time.GameDate
 import java.io.File
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 
-class GoldenFixtureTest {
+class SessionSyncGoldenFixtureTest {
     private val fixturesV1Dir: File by lazy {
         val root = System.getProperty("fixturesDir")
             ?: error("fixturesDir system property is not set")

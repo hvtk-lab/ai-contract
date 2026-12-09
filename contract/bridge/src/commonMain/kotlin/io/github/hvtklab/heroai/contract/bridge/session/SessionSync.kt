@@ -1,8 +1,8 @@
-package io.github.hvtklab.heroai.contract.bridge
+package io.github.hvtklab.heroai.contract.bridge.session
 
-import io.github.hvtklab.heroai.contract.common.CampaignIdentity
-import io.github.hvtklab.heroai.contract.common.GameDate
-import io.github.hvtklab.heroai.contract.common.HeroRef
+import io.github.hvtklab.heroai.contract.common.identity.CampaignIdentity
+import io.github.hvtklab.heroai.contract.common.identity.HeroRef
+import io.github.hvtklab.heroai.contract.common.time.GameDate
 import kotlinx.serialization.Serializable
 
 @Serializable
