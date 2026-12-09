@@ -20,7 +20,11 @@ Defines how `hero-ai-server` stores hero memories and social state in an indepen
 
 ### 2. Two-Level Campaign Identity
 - **Level 1 (`player_id`)**: Game character ID (`GNBJMIDPNMF`, e.g., Liu Bei vs. Cao Cao, or custom `NWJ0`).
-- **Level 2 (`campaign_key`)**: Deterministic key derived from `sha256(player_id | player_name | birth_year)` (with optional manual branch ID in Dashboard if two saves share all three).
+- **Level 2 (`campaign_key`)**: Deterministic SHA-256 partition key derived from `sha256(player_id | scenario_id | player_name | birth_year)` (with optional manual `branch_id` in Dashboard if two saves still share all four):
+  - `player_id`: Separates different historical characters.
+  - `scenario_id`: Scenario/start-year identifier (to be verified in `game-bridge` runtime state); separates campaigns playing the same historical hero in different scenarios (e.g., Cao Cao 184 vs. Cao Cao 200).
+  - `player_name`: Hero's display name; separates custom heroes (`NWJ0`) created in the same scenario.
+  - `birth_year`: Hero's birth year; further distinguishes custom heroes (`NWJ0`) sharing both a scenario and a name.
 - All memory, pair, and suggestion rows carry `campaign_key` as part of their partition scope.
 
 ### 3. Timeline Rewind (`Soft-Revert`)
@@ -34,7 +38,7 @@ Defines how `hero-ai-server` stores hero memories and social state in an indepen
 
 ## Testing and Verification
 - **Campaign Isolation Test**: Ingest events for `player_id = WJ10011` and `WJ10001`; assert queries for one never return rows from the other.
-- **Same-Hero Collision Test**: Ingest events for two `NWJ0` campaigns with different names/birth years; assert distinct `campaign_key` partitions.
+- **Same-Hero Collision Test**: Ingest events for two `NWJ0` campaigns with different names/birth years (and two Cao Cao campaigns with different `scenario_id` values); assert distinct `campaign_key` partitions.
 - **Rewind Test**: Ingest rows at day `100` and `180`, send `session/sync` at day `120`; assert day `180` rows flip to `is_reverted = 1` and are excluded from active queries and `@Fts5` search.
 
 ## Open Technical Questions
