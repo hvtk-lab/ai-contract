@@ -12,6 +12,8 @@ data class HeroPair(
         require(heroA != heroB) { "A hero cannot form a pair with themselves" }
     }
 
+    fun toList(): List<HeroId> = listOf(heroA, heroB)
+
     companion object {
         fun of(first: HeroId, second: HeroId): HeroPair =
             if (first.value <= second.value) {

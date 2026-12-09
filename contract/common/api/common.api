@@ -82,6 +82,7 @@ public final class io/github/hvtklab/heroai/contract/common/HeroPair {
 	public final fun getHeroA-wklxklI ()Ljava/lang/String;
 	public final fun getHeroB-wklxklI ()Ljava/lang/String;
 	public fun hashCode ()I
+	public final fun toList ()Ljava/util/List;
 	public fun toString ()Ljava/lang/String;
 }
 
@@ -152,6 +153,42 @@ public final class io/github/hvtklab/heroai/contract/common/HeroRelationType : j
 }
 
 public final class io/github/hvtklab/heroai/contract/common/HeroRelationType$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/RelationMetricDeltas {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/RelationMetricDeltas$Companion;
+	public fun <init> ()V
+	public fun <init> (IIII)V
+	public synthetic fun <init> (IIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()I
+	public final fun copy (IIII)Lio/github/hvtklab/heroai/contract/common/RelationMetricDeltas;
+	public static synthetic fun copy$default (Lio/github/hvtklab/heroai/contract/common/RelationMetricDeltas;IIIIILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/RelationMetricDeltas;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getApproval ()I
+	public final fun getFavor ()I
+	public final fun getGratitude ()I
+	public final fun getRespect ()I
+	public final fun getTotal ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/RelationMetricDeltas$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/RelationMetricDeltas$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/RelationMetricDeltas;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/RelationMetricDeltas;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/RelationMetricDeltas$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
