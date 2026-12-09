@@ -1,34 +1,38 @@
-public final class io/github/hvtklab/heroai/contract/bridge/command/AdjustFavorCommand : io/github/hvtklab/heroai/contract/bridge/command/BridgeCommand {
-	public static final field Companion Lio/github/hvtklab/heroai/contract/bridge/command/AdjustFavorCommand$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;IIILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+public final class io/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand : io/github/hvtklab/heroai/contract/bridge/command/BridgeCommand {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand$Companion;
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;IIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;IIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-JMVCCy4 ()Ljava/lang/String;
 	public final fun component2-wklxklI ()Ljava/lang/String;
 	public final fun component3 ()I
 	public final fun component4 ()I
-	public final fun copy-0k8ZgGE (Ljava/lang/String;Ljava/lang/String;II)Lio/github/hvtklab/heroai/contract/bridge/command/AdjustFavorCommand;
-	public static synthetic fun copy-0k8ZgGE$default (Lio/github/hvtklab/heroai/contract/bridge/command/AdjustFavorCommand;Ljava/lang/String;Ljava/lang/String;IIILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/command/AdjustFavorCommand;
+	public final fun component5 ()I
+	public final fun component6 ()I
+	public final fun copy-xILFalc (Ljava/lang/String;Ljava/lang/String;IIII)Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;
+	public static synthetic fun copy-xILFalc$default (Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;Ljava/lang/String;Ljava/lang/String;IIIIILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;
 	public fun equals (Ljava/lang/Object;)Z
-	public final fun getAgreeDelta ()I
+	public final fun getApprovalDelta ()I
 	public fun getCommandId-JMVCCy4 ()Ljava/lang/String;
 	public final fun getFavorDelta ()I
+	public final fun getGratitudeDelta ()I
 	public final fun getHeroId-wklxklI ()Ljava/lang/String;
+	public final fun getRespectDelta ()I
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
 
-public final synthetic class io/github/hvtklab/heroai/contract/bridge/command/AdjustFavorCommand$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/bridge/command/AdjustFavorCommand$$serializer;
+public final synthetic class io/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand$$serializer;
 	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/bridge/command/AdjustFavorCommand;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;
 	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
 	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/bridge/command/AdjustFavorCommand;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand;)V
 	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
 	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
 }
 
-public final class io/github/hvtklab/heroai/contract/bridge/command/AdjustFavorCommand$Companion {
+public final class io/github/hvtklab/heroai/contract/bridge/command/AdjustRelationMetricsCommand$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 

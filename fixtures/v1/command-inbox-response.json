@@ -3,11 +3,13 @@
     "campaignKey": "a1b2c3d4e5f60708",
     "commands": [
         {
-            "type": "adjust_favor",
+            "type": "adjust_relation_metrics",
             "commandId": "cmd_001",
             "heroId": "hero_guanyu",
             "favorDelta": 5,
-            "agreeDelta": 2
+            "respectDelta": 3,
+            "gratitudeDelta": 1,
+            "approvalDelta": 2
         },
         {
             "type": "set_relation",

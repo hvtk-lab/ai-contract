@@ -20,11 +20,13 @@ class CommandInboxGoldenFixtureTest {
             schemaVersion = 1,
             campaignKey = CampaignKey("a1b2c3d4e5f60708"),
             commands = listOf(
-                AdjustFavorCommand(
+                AdjustRelationMetricsCommand(
                     commandId = CommandId("cmd_001"),
                     heroId = HeroId("hero_guanyu"),
                     favorDelta = 5,
-                    agreeDelta = 2,
+                    respectDelta = 3,
+                    gratitudeDelta = 1,
+                    approvalDelta = 2,
                 ),
                 SetRelationCommand(
                     commandId = CommandId("cmd_002"),
