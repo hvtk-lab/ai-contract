@@ -9,7 +9,7 @@ Defines how `hero-ai-server` stores hero memories and social state in an indepen
 
 ## Current State
 
-`AISocial v1.4.2` writes JSON snapshots to `BepInEx\config\AISocial_snaps\<PlayerId>.json`. Switching characters separates files by `PlayerId`, but two campaigns using the same hero ID collide, and loading an older save leaves future timestamps in memory until overwritten.
+Earlier in-process mod prototypes stored per-character JSON snapshots directly under the BepInEx config directory. Switching characters separated files by `PlayerId`, but two campaigns using the same hero ID collided, and loading an older save left future timestamps in memory until overwritten.
 
 ## Proposed Design
 
@@ -29,12 +29,12 @@ Defines how `hero-ai-server` stores hero memories and social state in an indepen
 
 ### 3. Timeline Rewind (`Soft-Revert`)
 - Every time-bound row stores `game_day = year * 360 + month * 30 + day` and `is_reverted INTEGER NOT NULL DEFAULT 0`.
-- On `POST /api/v1/session/sync`, if `payload.game_day < campaign.last_seen_day`:
+- On receiving a session sync payload where `payload.game_day < campaign.last_seen_day`:
   - Inside a single Room transaction: mark `is_reverted = 1` for all rows in that `campaign_key` where `game_day > payload.game_day`, then update `campaign.last_seen_day = payload.game_day`.
 - All AI queries, `@Fts5` searches, and Dashboard feeds filter `WHERE is_reverted = 0`.
 
 ## Migration and Rollout
-- Phase 1 starts with a clean `memory.db` schema; legacy `v1.4.2` JSON files remain untouched in `BepInEx\config\AISocial_snaps\`.
+- Phase 1 starts with a clean `memory.db` schema; any pre-existing JSON snapshots from earlier in-process prototypes remain untouched.
 
 ## Testing and Verification
 - **Campaign Isolation Test**: Ingest events for `player_id = WJ10011` and `WJ10001`; assert queries for one never return rows from the other.
