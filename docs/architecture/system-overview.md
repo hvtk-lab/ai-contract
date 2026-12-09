@@ -27,6 +27,6 @@ flowchart LR
 | `hero-ai-dashboard` | On-demand visual inspection of hero memories, hierarchy chain, and server config | Direct access to `Save*.dat` or game memory |
 
 ## 3. Planned Evolution
-- **Phase 1**: Contract + `hero-ai-server` MVP + thin `game-bridge` running `SocialEngine` (`v1.4.2` parity).
+- **Phase 1**: Contract + `hero-ai-server` MVP + thin `game-bridge` with baseline `SocialEngine` parity.
 - **Phase 2**: `MindEngine` (3-axis capability/official suggestion model) + `hero-ai-dashboard`.
 - **Phase 3**: Optional Rust compute library via Mozilla `UniFFI` inside `hero-ai-server` (e.g. hybrid memory ranking / supply graph).

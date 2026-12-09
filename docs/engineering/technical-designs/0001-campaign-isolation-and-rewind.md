@@ -15,7 +15,7 @@ Earlier in-process mod prototypes stored per-character JSON snapshots directly u
 
 ### 1. Storage Location
 - Independent SQLite file (Room 3 + `BundledSQLiteDriver`, WAL mode):
-  `%LOCALAPPDATA%\AISocialSidecar\data\memory.db`
+  `%LOCALAPPDATA%\HVTKLab\hero-ai-server\data\memory.db`
 - Kept completely outside `SaveData` and Steam game folders.
 
 ### 2. Two-Level Campaign Identity
