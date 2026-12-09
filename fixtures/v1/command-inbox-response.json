@@ -1,0 +1,82 @@
+{
+    "schemaVersion": 1,
+    "campaignKey": "a1b2c3d4e5f60708",
+    "commands": [
+        {
+            "type": "adjust_favor",
+            "commandId": "cmd_001",
+            "heroId": "hero_guanyu",
+            "favorDelta": 5,
+            "agreeDelta": 2
+        },
+        {
+            "type": "set_relation",
+            "commandId": "cmd_002",
+            "heroA": "hero_liubei",
+            "heroB": "hero_guanyu",
+            "relationType": "SWORN_SIBLING"
+        },
+        {
+            "type": "show_notification",
+            "commandId": "cmd_003",
+            "title": {
+                "templateKey": "social.sworn_brotherhood.title",
+                "params": {}
+            },
+            "message": {
+                "templateKey": "social.sworn_brotherhood.body",
+                "params": {
+                    "heroA": {
+                        "type": "hero",
+                        "heroId": "hero_liubei",
+                        "fallbackName": "Liu Bei"
+                    },
+                    "heroB": {
+                        "type": "hero",
+                        "heroId": "hero_guanyu",
+                        "fallbackName": "Guan Yu"
+                    },
+                    "city": {
+                        "type": "city",
+                        "cityId": "city_xiapi",
+                        "fallbackName": "Xiapi"
+                    },
+                    "battles": {
+                        "type": "text",
+                        "value": "3"
+                    }
+                }
+            },
+            "importance": "HIGH",
+            "subjectHeroId": "hero_guanyu"
+        },
+        {
+            "type": "prompt_player_choice",
+            "commandId": "cmd_004",
+            "title": {
+                "templateKey": "social.proposal.title",
+                "params": {}
+            },
+            "description": {
+                "templateKey": "social.proposal.body",
+                "params": {
+                    "hero": {
+                        "type": "hero",
+                        "heroId": "hero_diaochan",
+                        "fallbackName": "Diao Chan"
+                    }
+                }
+            },
+            "choices": [
+                {
+                    "templateKey": "common.accept",
+                    "params": {}
+                },
+                {
+                    "templateKey": "common.decline",
+                    "params": {}
+                }
+            ]
+        }
+    ]
+}

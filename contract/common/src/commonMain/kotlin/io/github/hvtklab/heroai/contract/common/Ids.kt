@@ -34,3 +34,27 @@ value class CampaignKey(val value: String) {
         require(value.isNotBlank()) { "CampaignKey must not be blank" }
     }
 }
+
+@Serializable
+@JvmInline
+value class CityId(val value: String) {
+    init {
+        require(value.isNotBlank()) { "CityId must not be blank" }
+    }
+}
+
+@Serializable
+@JvmInline
+value class ProvinceId(val value: String) {
+    init {
+        require(value.isNotBlank()) { "ProvinceId must not be blank" }
+    }
+}
+
+@Serializable
+@JvmInline
+value class CommandId(val value: String) {
+    init {
+        require(value.isNotBlank()) { "CommandId must not be blank" }
+    }
+}

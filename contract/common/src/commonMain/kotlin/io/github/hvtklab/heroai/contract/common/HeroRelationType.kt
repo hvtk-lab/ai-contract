@@ -1,0 +1,15 @@
+package io.github.hvtklab.heroai.contract.common
+
+import kotlinx.serialization.Serializable
+
+@Serializable
+enum class HeroRelationType {
+    STRANGER,
+    ACQUAINTANCE,
+    FRIEND,
+    CLOSE_FRIEND,
+    SWORN_SIBLING,
+    LOVER,
+    SPOUSE,
+    RIVAL,
+}
