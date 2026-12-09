@@ -1,0 +1,76 @@
+package io.github.hvtklab.heroai.contract.bridge.command
+
+import io.github.hvtklab.heroai.contract.ContractJsonPretty
+import io.github.hvtklab.heroai.contract.bridge.GoldenFixtureAssertions.assertMatchesGoldenFixture
+import io.github.hvtklab.heroai.contract.common.HeroRelationType
+import io.github.hvtklab.heroai.contract.common.i18n.CityParam
+import io.github.hvtklab.heroai.contract.common.i18n.HeroParam
+import io.github.hvtklab.heroai.contract.common.i18n.LocalizedText
+import io.github.hvtklab.heroai.contract.common.i18n.TextParam
+import io.github.hvtklab.heroai.contract.common.id.CampaignKey
+import io.github.hvtklab.heroai.contract.common.id.CityId
+import io.github.hvtklab.heroai.contract.common.id.CommandId
+import io.github.hvtklab.heroai.contract.common.id.HeroId
+import kotlin.test.Test
+
+class CommandBatchGoldenFixtureTest {
+    @Test
+    fun commandBatchResponseMatchesGoldenFixture() {
+        val sample = CommandBatchResponse(
+            schemaVersion = 1,
+            campaignKey = CampaignKey("a1b2c3d4e5f60708"),
+            commands = listOf(
+                AdjustRelationMetricsCommand(
+                    commandId = CommandId("cmd_001"),
+                    heroId = HeroId("hero_guanyu"),
+                    favorDelta = 5,
+                    respectDelta = 3,
+                    gratitudeDelta = 1,
+                    approvalDelta = 2,
+                ),
+                SetRelationCommand(
+                    commandId = CommandId("cmd_002"),
+                    heroA = HeroId("hero_liubei"),
+                    heroB = HeroId("hero_guanyu"),
+                    relationType = HeroRelationType.SWORN_SIBLING,
+                ),
+                ShowNotificationCommand(
+                    commandId = CommandId("cmd_003"),
+                    title = LocalizedText(templateKey = "social.sworn_brotherhood.title"),
+                    message = LocalizedText(
+                        templateKey = "social.sworn_brotherhood.body",
+                        params = mapOf(
+                            "heroA" to HeroParam(HeroId("hero_liubei"), "Liu Bei"),
+                            "heroB" to HeroParam(HeroId("hero_guanyu"), "Guan Yu"),
+                            "city" to CityParam(CityId("city_xiapi"), "Xiapi"),
+                            "battles" to TextParam("3"),
+                        ),
+                    ),
+                    importance = NotificationImportance.HIGH,
+                    subjectHeroId = HeroId("hero_guanyu"),
+                ),
+                PromptPlayerChoiceCommand(
+                    commandId = CommandId("cmd_004"),
+                    title = LocalizedText(templateKey = "social.proposal.title"),
+                    description = LocalizedText(
+                        templateKey = "social.proposal.body",
+                        params = mapOf(
+                            "hero" to HeroParam(HeroId("hero_diaochan"), "Diao Chan"),
+                        ),
+                    ),
+                    choices = listOf(
+                        LocalizedText(templateKey = "common.accept"),
+                        LocalizedText(templateKey = "common.decline"),
+                    ),
+                ),
+            ),
+        )
+
+        assertMatchesGoldenFixture(
+            fileName = "command-batch-response.json",
+            actual = sample,
+            encode = { ContractJsonPretty.encodeToString(it) },
+            decode = { ContractJsonPretty.decodeFromString<CommandBatchResponse>(it) },
+        )
+    }
+}

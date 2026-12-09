@@ -1,8 +1,8 @@
 package io.github.hvtklab.heroai.contract.dashboard
 
-import io.github.hvtklab.heroai.contract.common.CampaignKey
 import io.github.hvtklab.heroai.contract.common.CampaignRef
 import io.github.hvtklab.heroai.contract.common.GameDate
+import io.github.hvtklab.heroai.contract.common.id.CampaignKey
 import kotlinx.serialization.Serializable
 
 @Serializable

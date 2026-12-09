@@ -8,6 +8,7 @@ val ContractJson: Json = Json {
     ignoreUnknownKeys = true
     encodeDefaults = true
     explicitNulls = false
+    classDiscriminator = "type"
 }
 
 val ContractJsonPretty: Json = Json(ContractJson) {

@@ -1,0 +1,58 @@
+package io.github.hvtklab.heroai.contract.bridge.event
+
+import io.github.hvtklab.heroai.contract.ContractJsonPretty
+import io.github.hvtklab.heroai.contract.bridge.GoldenFixtureAssertions.assertMatchesGoldenFixture
+import io.github.hvtklab.heroai.contract.common.GameDate
+import io.github.hvtklab.heroai.contract.common.HeroRelationType
+import io.github.hvtklab.heroai.contract.common.id.CampaignKey
+import io.github.hvtklab.heroai.contract.common.id.CityId
+import io.github.hvtklab.heroai.contract.common.id.CommandId
+import io.github.hvtklab.heroai.contract.common.id.FactionId
+import io.github.hvtklab.heroai.contract.common.id.HeroId
+import io.github.hvtklab.heroai.contract.common.id.ProvinceId
+import kotlin.test.Test
+
+class EventBatchGoldenFixtureTest {
+    @Test
+    fun eventBatchRequestMatchesGoldenFixture() {
+        val sample = EventBatchRequest(
+            schemaVersion = 1,
+            campaignKey = CampaignKey("a1b2c3d4e5f60708"),
+            events = listOf(
+                DayTickEvent(
+                    date = GameDate(year = 190, month = 3, day = 15),
+                    heroes = listOf(
+                        HeroSnapshot(
+                            heroId = HeroId("hero_guanyu"),
+                            name = "Guan Yu",
+                            factionId = FactionId("faction_shu"),
+                            cityId = CityId("city_xiapi"),
+                            provinceId = ProvinceId("province_xu"),
+                            nativePlayerFavor = 75,
+                            playerRelation = HeroRelationType.SWORN_SIBLING,
+                            traits = listOf("loyal", "brave"),
+                        ),
+                    ),
+                ),
+                BattleEndedEvent(
+                    date = GameDate(year = 190, month = 3, day = 15),
+                    cityId = CityId("city_xiapi"),
+                    cityName = "Xiapi",
+                    won = true,
+                    comradeIds = listOf(HeroId("hero_liubei"), HeroId("hero_guanyu")),
+                ),
+                PlayerDecisionEvent(
+                    commandId = CommandId("cmd_004"),
+                    choiceIndex = 0,
+                ),
+            ),
+        )
+
+        assertMatchesGoldenFixture(
+            fileName = "event-batch-request.json",
+            actual = sample,
+            encode = { ContractJsonPretty.encodeToString(it) },
+            decode = { ContractJsonPretty.decodeFromString<EventBatchRequest>(it) },
+        )
+    }
+}

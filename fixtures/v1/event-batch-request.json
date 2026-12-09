@@ -1,0 +1,49 @@
+{
+    "schemaVersion": 1,
+    "campaignKey": "a1b2c3d4e5f60708",
+    "events": [
+        {
+            "type": "day_tick",
+            "date": {
+                "year": 190,
+                "month": 3,
+                "day": 15
+            },
+            "heroes": [
+                {
+                    "heroId": "hero_guanyu",
+                    "name": "Guan Yu",
+                    "factionId": "faction_shu",
+                    "cityId": "city_xiapi",
+                    "provinceId": "province_xu",
+                    "nativePlayerFavor": 75,
+                    "playerRelation": "SWORN_SIBLING",
+                    "traits": [
+                        "loyal",
+                        "brave"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "battle_ended",
+            "date": {
+                "year": 190,
+                "month": 3,
+                "day": 15
+            },
+            "cityId": "city_xiapi",
+            "cityName": "Xiapi",
+            "won": true,
+            "comradeIds": [
+                "hero_liubei",
+                "hero_guanyu"
+            ]
+        },
+        {
+            "type": "player_decision",
+            "commandId": "cmd_004",
+            "choiceIndex": 0
+        }
+    ]
+}

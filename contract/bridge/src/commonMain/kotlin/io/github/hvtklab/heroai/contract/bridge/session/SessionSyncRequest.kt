@@ -1,6 +1,5 @@
-package io.github.hvtklab.heroai.contract.bridge
+package io.github.hvtklab.heroai.contract.bridge.session
 
-import io.github.hvtklab.heroai.contract.common.CampaignKey
 import io.github.hvtklab.heroai.contract.common.CampaignRef
 import io.github.hvtklab.heroai.contract.common.GameDate
 import io.github.hvtklab.heroai.contract.common.HeroRef
@@ -12,11 +11,4 @@ data class SessionSyncRequest(
     val campaign: CampaignRef,
     val currentDate: GameDate,
     val playerHero: HeroRef,
-)
-
-@Serializable
-data class SessionSyncResponse(
-    val campaignKey: CampaignKey,
-    val rewoundFromDay: Int? = null,
-    val serverVersion: String,
 )
