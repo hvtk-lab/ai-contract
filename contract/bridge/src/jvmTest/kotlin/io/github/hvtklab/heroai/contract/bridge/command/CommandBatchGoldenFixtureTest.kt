@@ -13,10 +13,10 @@ import io.github.hvtklab.heroai.contract.common.id.CommandId
 import io.github.hvtklab.heroai.contract.common.id.HeroId
 import kotlin.test.Test
 
-class CommandInboxGoldenFixtureTest {
+class CommandBatchGoldenFixtureTest {
     @Test
-    fun commandInboxResponseMatchesGoldenFixture() {
-        val sample = CommandInboxResponse(
+    fun commandBatchResponseMatchesGoldenFixture() {
+        val sample = CommandBatchResponse(
             schemaVersion = 1,
             campaignKey = CampaignKey("a1b2c3d4e5f60708"),
             commands = listOf(
@@ -67,10 +67,10 @@ class CommandInboxGoldenFixtureTest {
         )
 
         assertMatchesGoldenFixture(
-            fileName = "command-inbox-response.json",
+            fileName = "command-batch-response.json",
             actual = sample,
             encode = { ContractJsonPretty.encodeToString(it) },
-            decode = { ContractJsonPretty.decodeFromString<CommandInboxResponse>(it) },
+            decode = { ContractJsonPretty.decodeFromString<CommandBatchResponse>(it) },
         )
     }
 }

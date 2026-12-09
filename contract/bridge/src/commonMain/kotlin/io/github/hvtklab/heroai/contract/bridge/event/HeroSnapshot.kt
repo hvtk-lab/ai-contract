@@ -16,6 +16,5 @@ data class HeroSnapshot(
     val provinceId: ProvinceId? = null,
     val nativePlayerFavor: Int = 0,
     val playerRelation: HeroRelationType = HeroRelationType.STRANGER,
-    val isPlayerFamily: Boolean = false,
     val traits: List<String> = emptyList(),
 )

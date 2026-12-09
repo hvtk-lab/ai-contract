@@ -30,7 +30,6 @@ class EventBatchGoldenFixtureTest {
                             provinceId = ProvinceId("province_xu"),
                             nativePlayerFavor = 75,
                             playerRelation = HeroRelationType.SWORN_SIBLING,
-                            isPlayerFamily = true,
                             traits = listOf("loyal", "brave"),
                         ),
                     ),

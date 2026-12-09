@@ -18,7 +18,6 @@
                     "provinceId": "province_xu",
                     "nativePlayerFavor": 75,
                     "playerRelation": "SWORN_SIBLING",
-                    "isPlayerFamily": true,
                     "traits": [
                         "loyal",
                         "brave"

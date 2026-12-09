@@ -105,11 +105,14 @@ public final class io/github/hvtklab/heroai/contract/common/HeroRef$Companion {
 
 public final class io/github/hvtklab/heroai/contract/common/HeroRelationType : java/lang/Enum {
 	public static final field ACQUAINTANCE Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
+	public static final field CHILD Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
 	public static final field CLOSE_FRIEND Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
 	public static final field Companion Lio/github/hvtklab/heroai/contract/common/HeroRelationType$Companion;
 	public static final field FRIEND Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
 	public static final field LOVER Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
+	public static final field PARENT Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
 	public static final field RIVAL Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
+	public static final field SIBLING Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
 	public static final field SPOUSE Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
 	public static final field STRANGER Lio/github/hvtklab/heroai/contract/common/HeroRelationType;
 	public static final field SWORN_SIBLING Lio/github/hvtklab/heroai/contract/common/HeroRelationType;

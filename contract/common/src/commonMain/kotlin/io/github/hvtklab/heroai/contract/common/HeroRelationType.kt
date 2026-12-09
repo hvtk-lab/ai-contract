@@ -11,5 +11,8 @@ enum class HeroRelationType {
     SWORN_SIBLING,
     LOVER,
     SPOUSE,
+    PARENT,
+    CHILD,
+    SIBLING,
     RIVAL,
 }
