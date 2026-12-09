@@ -1,0 +1,34 @@
+# Hero AI Suite — Documentation Index
+
+Documentation index for the **Hero AI Suite** (`hero-ai-contract`, `hero-ai-server`, `hero-ai-dashboard`, and the Hero AI wire of `game-bridge`).
+
+*Organization-wide Constitution, Workflow, and PR template live in [`hvtk-lab/.github`](https://github.com/hvtk-lab/.github).*
+
+## 0. Doc Map
+
+| # | Question | Lives in |
+|---|---|---|
+| 1 | Why does HVTK Lab exist & how do PRs/Issues work? | [`hvtk-lab/.github`](https://github.com/hvtk-lab/.github) (`CONSTITUTION.md`, `WORKFLOW.md`) |
+| 2 | What must an agent know before editing this repo? | `<repo>/AGENTS.md` |
+| 3 | How is the Hero AI system structured end-to-end? | [`architecture/system-overview.md`](./architecture/system-overview.md) |
+| 4 | What is on the wire (DTOs & golden fixtures)? | `hero-ai-contract` Kotlin modules + exported JSON fixtures |
+| 5 | Why was a single technical decision made? | [`engineering/adr/`](./engineering/adr/) |
+| 6 | How is a specific subsystem designed technically? | [`engineering/technical-designs/`](./engineering/technical-designs/) |
+| 7 | What are we building now / next? | GitHub Issues in `hero-ai-contract` (cross-repo) or each repo |
+
+## 1. Repositories in the Hero AI Suite
+
+| Repository | Stack | Role |
+|---|---|---|
+| [`hero-ai-contract`](https://github.com/hvtk-lab/hero-ai-contract) | Kotlin Multiplatform (`kotlinx.serialization`) | Wire DTOs, golden JSON fixtures, Hero AI docs |
+| [`hero-ai-server`](https://github.com/hvtk-lab/hero-ai-server) | Kotlin (`Ktor` + `Room 3` `@Fts5` + optional Rust `UniFFI`) | Local sidecar: engines, independent `memory.db`, optional LLM |
+| [`hero-ai-dashboard`](https://github.com/hvtk-lab/hero-ai-dashboard) | Kotlin (`Compose Multiplatform` Desktop/Web) | On-demand UI for memories, hierarchy, suggestions, LLM config |
+| [`game-bridge`](https://github.com/hvtk-lab/game-bridge) | C# (`.NET` / BepInEx 6 IL2CPP / Harmony) | Thin in-game forwarder & command executor |
+
+## 2. Engineering Index
+
+- **ADRs**:
+  - [ADR-0001: Decoupled Local Kotlin Sidecar](./engineering/adr/0001-local-kotlin-sidecar.md)
+  - [ADR-0002: Golden JSON Fixtures for Kotlin–C# Sync](./engineering/adr/0002-golden-json-fixtures.md)
+- **Technical Designs**:
+  - [TD-0001: Campaign Isolation and Save/Load Rewind](./engineering/technical-designs/0001-campaign-isolation-and-rewind.md)

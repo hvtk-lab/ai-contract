@@ -1,4 +1,4 @@
-# ai-contract
+# hero-ai-contract
 
 Kotlin Multiplatform shared contracts (DTOs + JSON schema) between game bridge, AI server and dashboard.
 
