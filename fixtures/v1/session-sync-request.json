@@ -1,0 +1,19 @@
+{
+    "schemaVersion": 1,
+    "campaign": {
+        "playerId": "hero_caocao",
+        "scenarioId": "scenario_190",
+        "playerName": "Cao Cao",
+        "birthYear": 155
+    },
+    "currentDate": {
+        "year": 190,
+        "month": 3,
+        "day": 15
+    },
+    "playerHero": {
+        "heroId": "hero_caocao",
+        "name": "Cao Cao",
+        "factionId": "faction_wei"
+    }
+}

@@ -28,7 +28,7 @@ Earlier in-process mod prototypes stored per-character JSON snapshots directly u
 - All memory, pair, and suggestion rows carry `campaign_key` as part of their partition scope.
 
 ### 3. Timeline Rewind (`Soft-Revert`)
-- Every time-bound record stores a monotonic `game_day` (`year * 360 + month * 30 + day`) and a boolean `is_reverted` flag (default `false`).
+- Every time-bound record stores a monotonic `game_day` (`year * 372 + (month - 1) * 31 + day`) and a boolean `is_reverted` flag (default `false`).
 - On receiving a session sync payload where `payload.game_day < campaign.last_seen_day`:
   - Inside a single atomic transaction: mark `is_reverted = true` for all rows in that `campaign_key` with `game_day > payload.game_day`, then update `campaign.last_seen_day = payload.game_day`.
 - All active AI queries, `@Fts5` searches, and Dashboard feeds exclude reverted rows.

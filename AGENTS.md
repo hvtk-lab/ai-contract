@@ -11,3 +11,10 @@
 - **Single Source of Truth for Hero AI wire payloads**: `hero-ai-server` and `hero-ai-dashboard` consume these Kotlin modules directly.
 - **Golden JSON Fixtures for C#**: every wire DTO change must update and verify exported golden JSON fixtures so `game-bridge` (C#) catches schema drift in unit tests.
 - Never commit copyrighted game binaries, assets, or raw game JSON files.
+
+## 3. Build & Verification Commands
+```powershell
+.\gradlew.bat apiCheck jvmTest compileKotlinWasmJs
+.\gradlew.bat apiDump
+.\gradlew.bat :contract:bridge:jvmTest -PupdateFixtures=true
+```
