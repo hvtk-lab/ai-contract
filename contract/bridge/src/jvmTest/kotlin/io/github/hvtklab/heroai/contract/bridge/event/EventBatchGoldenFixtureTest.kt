@@ -4,6 +4,7 @@ import io.github.hvtklab.heroai.contract.ContractJsonPretty
 import io.github.hvtklab.heroai.contract.bridge.GoldenFixtureAssertions.assertMatchesGoldenFixture
 import io.github.hvtklab.heroai.contract.common.GameDate
 import io.github.hvtklab.heroai.contract.common.HeroRelationType
+import io.github.hvtklab.heroai.contract.common.RelationMetrics
 import io.github.hvtklab.heroai.contract.common.id.CampaignKey
 import io.github.hvtklab.heroai.contract.common.id.CityId
 import io.github.hvtklab.heroai.contract.common.id.CommandId
@@ -28,7 +29,7 @@ class EventBatchGoldenFixtureTest {
                             factionId = FactionId("faction_shu"),
                             cityId = CityId("city_xiapi"),
                             provinceId = ProvinceId("province_xu"),
-                            nativePlayerFavor = 75,
+                            nativePlayerMetrics = RelationMetrics(favor = 75),
                             playerRelation = HeroRelationType.SWORN_SIBLING,
                             traits = listOf("loyal", "brave"),
                             stats = HeroStats(
