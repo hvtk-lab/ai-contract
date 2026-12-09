@@ -4,7 +4,7 @@ import io.github.hvtklab.heroai.contract.ContractJsonPretty
 import io.github.hvtklab.heroai.contract.bridge.GoldenFixtureAssertions.assertMatchesGoldenFixture
 import io.github.hvtklab.heroai.contract.common.HeroPair
 import io.github.hvtklab.heroai.contract.common.HeroRelationType
-import io.github.hvtklab.heroai.contract.common.RelationMetricDeltas
+import io.github.hvtklab.heroai.contract.common.RelationMetrics
 import io.github.hvtklab.heroai.contract.common.i18n.CityParam
 import io.github.hvtklab.heroai.contract.common.i18n.HeroParam
 import io.github.hvtklab.heroai.contract.common.i18n.LocalizedText
@@ -25,7 +25,7 @@ class CommandBatchGoldenFixtureTest {
                 AdjustRelationMetricsCommand(
                     commandId = CommandId("cmd_001"),
                     pair = HeroPair.of(HeroId("hero_liubei"), HeroId("hero_guanyu")),
-                    deltas = RelationMetricDeltas(
+                    delta = RelationMetrics(
                         favor = 5,
                         respect = 3,
                         gratitude = 1,

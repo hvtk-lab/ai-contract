@@ -1,7 +1,7 @@
 package io.github.hvtklab.heroai.contract.bridge.command
 
 import io.github.hvtklab.heroai.contract.common.HeroPair
-import io.github.hvtklab.heroai.contract.common.RelationMetricDeltas
+import io.github.hvtklab.heroai.contract.common.RelationMetrics
 import io.github.hvtklab.heroai.contract.common.id.CommandId
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
@@ -11,5 +11,5 @@ import kotlinx.serialization.Serializable
 data class AdjustRelationMetricsCommand(
     override val commandId: CommandId,
     val pair: HeroPair,
-    val deltas: RelationMetricDeltas = RelationMetricDeltas(),
+    val delta: RelationMetrics = RelationMetrics(),
 ) : ServerCommand
