@@ -9,7 +9,8 @@ import kotlinx.serialization.Serializable
 @SerialName("adjust_relation_metrics")
 data class AdjustRelationMetricsCommand(
     override val commandId: CommandId,
-    val heroId: HeroId,
+    val heroA: HeroId,
+    val heroB: HeroId,
     val favorDelta: Int = 0,
     val respectDelta: Int = 0,
     val gratitudeDelta: Int = 0,

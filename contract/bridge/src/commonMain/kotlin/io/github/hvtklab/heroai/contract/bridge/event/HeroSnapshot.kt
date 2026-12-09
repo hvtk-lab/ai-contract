@@ -17,4 +17,7 @@ data class HeroSnapshot(
     val nativePlayerFavor: Int = 0,
     val playerRelation: HeroRelationType = HeroRelationType.STRANGER,
     val traits: List<String> = emptyList(),
+    val stats: HeroStats = HeroStats(),
+    val isCivil: Boolean = false,
+    val merit: Int = 0,
 )

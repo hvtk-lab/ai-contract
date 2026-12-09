@@ -22,7 +22,8 @@ class CommandBatchGoldenFixtureTest {
             commands = listOf(
                 AdjustRelationMetricsCommand(
                     commandId = CommandId("cmd_001"),
-                    heroId = HeroId("hero_guanyu"),
+                    heroA = HeroId("hero_liubei"),
+                    heroB = HeroId("hero_guanyu"),
                     favorDelta = 5,
                     respectDelta = 3,
                     gratitudeDelta = 1,

@@ -13,5 +13,5 @@ data class BattleEndedEvent(
     val cityId: CityId? = null,
     val cityName: String,
     val won: Boolean,
-    val comradeIds: List<HeroId>,
+    val participantIds: List<HeroId>,
 ) : GameEvent

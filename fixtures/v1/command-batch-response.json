@@ -5,7 +5,8 @@
         {
             "type": "adjust_relation_metrics",
             "commandId": "cmd_001",
-            "heroId": "hero_guanyu",
+            "heroA": "hero_liubei",
+            "heroB": "hero_guanyu",
             "favorDelta": 5,
             "respectDelta": 3,
             "gratitudeDelta": 1,
