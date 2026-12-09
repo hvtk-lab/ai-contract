@@ -1,4 +1,4 @@
-package io.github.hvtklab.heroai.contract.common.time
+package io.github.hvtklab.heroai.contract.common
 
 import kotlinx.serialization.Serializable
 
@@ -10,9 +10,9 @@ data class GameDate(
 ) {
     init {
         require(month in 1..12) { "month must be in 1..12, got $month" }
-        require(day in 1..30) { "day must be in 1..30, got $day" }
+        require(day in 1..31) { "day must be in 1..31, got $day" }
     }
 
     val gameDay: Int
-        get() = year * 360 + month * 30 + day
+        get() = year * 372 + (month - 1) * 31 + day
 }
