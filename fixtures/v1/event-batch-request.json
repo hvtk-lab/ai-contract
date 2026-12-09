@@ -16,7 +16,12 @@
                     "factionId": "faction_shu",
                     "cityId": "city_xiapi",
                     "provinceId": "province_xu",
-                    "nativePlayerFavor": 75,
+                    "nativePlayerMetrics": {
+                        "favor": 75,
+                        "respect": 0,
+                        "gratitude": 0,
+                        "approval": 0
+                    },
                     "playerRelation": "SWORN_SIBLING",
                     "traits": [
                         "loyal",

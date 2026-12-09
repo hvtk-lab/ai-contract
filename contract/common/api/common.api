@@ -50,6 +50,7 @@ public final class io/github/hvtklab/heroai/contract/common/GameDate {
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getDay ()I
 	public final fun getGameDay ()I
+	public final fun getInWholeMonths ()I
 	public final fun getMonth ()I
 	public final fun getYear ()I
 	public fun hashCode ()I
@@ -82,6 +83,7 @@ public final class io/github/hvtklab/heroai/contract/common/HeroPair {
 	public final fun getHeroA-wklxklI ()Ljava/lang/String;
 	public final fun getHeroB-wklxklI ()Ljava/lang/String;
 	public fun hashCode ()I
+	public final fun toList ()Ljava/util/List;
 	public fun toString ()Ljava/lang/String;
 }
 
@@ -152,6 +154,43 @@ public final class io/github/hvtklab/heroai/contract/common/HeroRelationType : j
 }
 
 public final class io/github/hvtklab/heroai/contract/common/HeroRelationType$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/RelationMetrics {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/RelationMetrics$Companion;
+	public fun <init> ()V
+	public fun <init> (IIII)V
+	public synthetic fun <init> (IIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()I
+	public final fun copy (IIII)Lio/github/hvtklab/heroai/contract/common/RelationMetrics;
+	public static synthetic fun copy$default (Lio/github/hvtklab/heroai/contract/common/RelationMetrics;IIIIILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/common/RelationMetrics;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getApproval ()I
+	public final fun getFavor ()I
+	public final fun getGratitude ()I
+	public final fun getRespect ()I
+	public final fun getTotal ()I
+	public fun hashCode ()I
+	public final fun plus (Lio/github/hvtklab/heroai/contract/common/RelationMetrics;)Lio/github/hvtklab/heroai/contract/common/RelationMetrics;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/github/hvtklab/heroai/contract/common/RelationMetrics$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/github/hvtklab/heroai/contract/common/RelationMetrics$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/github/hvtklab/heroai/contract/common/RelationMetrics;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/github/hvtklab/heroai/contract/common/RelationMetrics;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/RelationMetrics$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 

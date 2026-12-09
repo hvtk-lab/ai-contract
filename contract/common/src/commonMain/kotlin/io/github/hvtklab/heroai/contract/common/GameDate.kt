@@ -15,4 +15,7 @@ data class GameDate(
 
     val gameDay: Int
         get() = year * 372 + (month - 1) * 31 + day
+
+    val inWholeMonths: Int
+        get() = year * 12 + (month - 1)
 }

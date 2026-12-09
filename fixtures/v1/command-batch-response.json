@@ -9,10 +9,12 @@
                 "heroA": "hero_guanyu",
                 "heroB": "hero_liubei"
             },
-            "favorDelta": 5,
-            "respectDelta": 3,
-            "gratitudeDelta": 1,
-            "approvalDelta": 2
+            "delta": {
+                "favor": 5,
+                "respect": 3,
+                "gratitude": 1,
+                "approval": 2
+            }
         },
         {
             "type": "set_relation",
