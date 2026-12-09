@@ -428,11 +428,11 @@ public final class io/github/hvtklab/heroai/contract/bridge/event/HeroStats {
 	public static synthetic fun copy$default (Lio/github/hvtklab/heroai/contract/bridge/event/HeroStats;IIIIIIILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/event/HeroStats;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getCharm ()I
-	public final fun getForce ()I
+	public final fun getIntelligence ()I
+	public final fun getLeadership ()I
 	public final fun getPolitics ()I
-	public final fun getRule ()I
+	public final fun getValor ()I
 	public final fun getWill ()I
-	public final fun getWise ()I
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
