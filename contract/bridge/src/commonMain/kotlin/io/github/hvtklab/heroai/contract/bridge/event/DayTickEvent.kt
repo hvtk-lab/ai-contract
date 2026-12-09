@@ -9,4 +9,4 @@ import kotlinx.serialization.Serializable
 data class DayTickEvent(
     val date: GameDate,
     val heroes: List<HeroSnapshot>,
-) : GameEvent
+) : BridgeEvent

@@ -2,6 +2,7 @@ package io.github.hvtklab.heroai.contract.bridge.command
 
 import io.github.hvtklab.heroai.contract.ContractJsonPretty
 import io.github.hvtklab.heroai.contract.bridge.GoldenFixtureAssertions.assertMatchesGoldenFixture
+import io.github.hvtklab.heroai.contract.common.HeroPair
 import io.github.hvtklab.heroai.contract.common.HeroRelationType
 import io.github.hvtklab.heroai.contract.common.i18n.CityParam
 import io.github.hvtklab.heroai.contract.common.i18n.HeroParam
@@ -16,13 +17,13 @@ import kotlin.test.Test
 class CommandBatchGoldenFixtureTest {
     @Test
     fun commandBatchResponseMatchesGoldenFixture() {
-        val sample = CommandBatchResponse(
+        val sample = ServerCommandBatchResponse(
             schemaVersion = 1,
             campaignKey = CampaignKey("a1b2c3d4e5f60708"),
             commands = listOf(
                 AdjustRelationMetricsCommand(
                     commandId = CommandId("cmd_001"),
-                    heroId = HeroId("hero_guanyu"),
+                    pair = HeroPair.of(HeroId("hero_liubei"), HeroId("hero_guanyu")),
                     favorDelta = 5,
                     respectDelta = 3,
                     gratitudeDelta = 1,
@@ -30,8 +31,7 @@ class CommandBatchGoldenFixtureTest {
                 ),
                 SetRelationCommand(
                     commandId = CommandId("cmd_002"),
-                    heroA = HeroId("hero_liubei"),
-                    heroB = HeroId("hero_guanyu"),
+                    pair = HeroPair.of(HeroId("hero_liubei"), HeroId("hero_guanyu")),
                     relationType = HeroRelationType.SWORN_SIBLING,
                 ),
                 ShowNotificationCommand(
@@ -70,7 +70,23 @@ class CommandBatchGoldenFixtureTest {
             fileName = "command-batch-response.json",
             actual = sample,
             encode = { ContractJsonPretty.encodeToString(it) },
-            decode = { ContractJsonPretty.decodeFromString<CommandBatchResponse>(it) },
+            decode = { ContractJsonPretty.decodeFromString<ServerCommandBatchResponse>(it) },
+        )
+    }
+
+    @Test
+    fun commandAckRequestMatchesGoldenFixture() {
+        val sample = BridgeCommandAckRequest(
+            schemaVersion = 1,
+            campaignKey = CampaignKey("a1b2c3d4e5f60708"),
+            commandIds = listOf(CommandId("cmd_001"), CommandId("cmd_002")),
+        )
+
+        assertMatchesGoldenFixture(
+            fileName = "command-ack-request.json",
+            actual = sample,
+            encode = { ContractJsonPretty.encodeToString(it) },
+            decode = { ContractJsonPretty.decodeFromString<BridgeCommandAckRequest>(it) },
         )
     }
 }

@@ -1,11 +1,11 @@
-package io.github.hvtklab.heroai.contract.bridge.event
+package io.github.hvtklab.heroai.contract.bridge.command
 
 import io.github.hvtklab.heroai.contract.common.id.CampaignKey
 import kotlinx.serialization.Serializable
 
 @Serializable
-data class EventBatchRequest(
+data class ServerCommandBatchResponse(
     val schemaVersion: Int = 1,
     val campaignKey: CampaignKey,
-    val events: List<GameEvent>,
+    val commands: List<ServerCommand>,
 )

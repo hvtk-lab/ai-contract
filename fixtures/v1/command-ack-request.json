@@ -1,0 +1,8 @@
+{
+    "schemaVersion": 1,
+    "campaignKey": "a1b2c3d4e5f60708",
+    "commandIds": [
+        "cmd_001",
+        "cmd_002"
+    ]
+}

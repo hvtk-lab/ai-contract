@@ -15,7 +15,7 @@ import kotlin.test.Test
 class EventBatchGoldenFixtureTest {
     @Test
     fun eventBatchRequestMatchesGoldenFixture() {
-        val sample = EventBatchRequest(
+        val sample = BridgeEventBatchRequest(
             schemaVersion = 1,
             campaignKey = CampaignKey("a1b2c3d4e5f60708"),
             events = listOf(
@@ -31,6 +31,15 @@ class EventBatchGoldenFixtureTest {
                             nativePlayerFavor = 75,
                             playerRelation = HeroRelationType.SWORN_SIBLING,
                             traits = listOf("loyal", "brave"),
+                            stats = HeroStats(
+                                leadership = 95,
+                                valor = 97,
+                                intelligence = 75,
+                                politics = 62,
+                                charm = 93,
+                                will = 93,
+                            ),
+                            merit = 14500,
                         ),
                     ),
                 ),
@@ -39,7 +48,7 @@ class EventBatchGoldenFixtureTest {
                     cityId = CityId("city_xiapi"),
                     cityName = "Xiapi",
                     won = true,
-                    comradeIds = listOf(HeroId("hero_liubei"), HeroId("hero_guanyu")),
+                    participantIds = listOf(HeroId("hero_liubei"), HeroId("hero_guanyu")),
                 ),
                 PlayerDecisionEvent(
                     commandId = CommandId("cmd_004"),
@@ -52,7 +61,23 @@ class EventBatchGoldenFixtureTest {
             fileName = "event-batch-request.json",
             actual = sample,
             encode = { ContractJsonPretty.encodeToString(it) },
-            decode = { ContractJsonPretty.decodeFromString<EventBatchRequest>(it) },
+            decode = { ContractJsonPretty.decodeFromString<BridgeEventBatchRequest>(it) },
+        )
+    }
+
+    @Test
+    fun eventBatchAckResponseMatchesGoldenFixture() {
+        val sample = ServerEventAckResponse(
+            accepted = true,
+            processedEvents = 3,
+            queuedCommands = 2,
+        )
+
+        assertMatchesGoldenFixture(
+            fileName = "event-batch-ack-response.json",
+            actual = sample,
+            encode = { ContractJsonPretty.encodeToString(it) },
+            decode = { ContractJsonPretty.decodeFromString<ServerEventAckResponse>(it) },
         )
     }
 }

@@ -12,7 +12,7 @@ data class PromptPlayerChoiceCommand(
     val title: LocalizedText,
     val description: LocalizedText,
     val choices: List<LocalizedText>,
-) : BridgeCommand {
+) : ServerCommand {
     init {
         require(choices.isNotEmpty()) { "choices must not be empty" }
     }

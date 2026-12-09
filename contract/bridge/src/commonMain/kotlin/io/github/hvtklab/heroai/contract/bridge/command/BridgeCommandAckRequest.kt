@@ -1,11 +1,12 @@
 package io.github.hvtklab.heroai.contract.bridge.command
 
 import io.github.hvtklab.heroai.contract.common.id.CampaignKey
+import io.github.hvtklab.heroai.contract.common.id.CommandId
 import kotlinx.serialization.Serializable
 
 @Serializable
-data class CommandBatchResponse(
+data class BridgeCommandAckRequest(
     val schemaVersion: Int = 1,
     val campaignKey: CampaignKey,
-    val commands: List<BridgeCommand>,
+    val commandIds: List<CommandId>,
 )
