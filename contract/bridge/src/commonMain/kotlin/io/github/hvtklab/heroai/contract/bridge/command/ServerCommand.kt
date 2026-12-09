@@ -4,6 +4,6 @@ import io.github.hvtklab.heroai.contract.common.id.CommandId
 import kotlinx.serialization.Serializable
 
 @Serializable
-sealed interface BridgeCommand {
+sealed interface ServerCommand {
     val commandId: CommandId
 }

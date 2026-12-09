@@ -14,4 +14,4 @@ data class AdjustRelationMetricsCommand(
     val respectDelta: Int = 0,
     val gratitudeDelta: Int = 0,
     val approvalDelta: Int = 0,
-) : BridgeCommand
+) : ServerCommand

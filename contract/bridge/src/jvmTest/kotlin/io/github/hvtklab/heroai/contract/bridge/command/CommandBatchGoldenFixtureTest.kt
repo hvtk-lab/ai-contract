@@ -17,7 +17,7 @@ import kotlin.test.Test
 class CommandBatchGoldenFixtureTest {
     @Test
     fun commandBatchResponseMatchesGoldenFixture() {
-        val sample = CommandBatchResponse(
+        val sample = ServerCommandBatchResponse(
             schemaVersion = 1,
             campaignKey = CampaignKey("a1b2c3d4e5f60708"),
             commands = listOf(
@@ -70,13 +70,13 @@ class CommandBatchGoldenFixtureTest {
             fileName = "command-batch-response.json",
             actual = sample,
             encode = { ContractJsonPretty.encodeToString(it) },
-            decode = { ContractJsonPretty.decodeFromString<CommandBatchResponse>(it) },
+            decode = { ContractJsonPretty.decodeFromString<ServerCommandBatchResponse>(it) },
         )
     }
 
     @Test
     fun commandAckRequestMatchesGoldenFixture() {
-        val sample = CommandAckRequest(
+        val sample = BridgeCommandAckRequest(
             schemaVersion = 1,
             campaignKey = CampaignKey("a1b2c3d4e5f60708"),
             commandIds = listOf(CommandId("cmd_001"), CommandId("cmd_002")),
@@ -86,7 +86,7 @@ class CommandBatchGoldenFixtureTest {
             fileName = "command-ack-request.json",
             actual = sample,
             encode = { ContractJsonPretty.encodeToString(it) },
-            decode = { ContractJsonPretty.decodeFromString<CommandAckRequest>(it) },
+            decode = { ContractJsonPretty.decodeFromString<BridgeCommandAckRequest>(it) },
         )
     }
 }

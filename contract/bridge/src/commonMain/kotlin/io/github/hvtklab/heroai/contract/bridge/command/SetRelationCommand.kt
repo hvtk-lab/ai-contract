@@ -12,4 +12,4 @@ data class SetRelationCommand(
     override val commandId: CommandId,
     val pair: HeroPair,
     val relationType: HeroRelationType,
-) : BridgeCommand
+) : ServerCommand

@@ -4,8 +4,8 @@ import io.github.hvtklab.heroai.contract.common.id.CampaignKey
 import kotlinx.serialization.Serializable
 
 @Serializable
-data class CommandBatchResponse(
+data class ServerCommandBatchResponse(
     val schemaVersion: Int = 1,
     val campaignKey: CampaignKey,
-    val commands: List<BridgeCommand>,
+    val commands: List<ServerCommand>,
 )

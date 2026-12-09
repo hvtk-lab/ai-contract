@@ -4,8 +4,8 @@ import io.github.hvtklab.heroai.contract.common.id.CampaignKey
 import kotlinx.serialization.Serializable
 
 @Serializable
-data class EventBatchRequest(
+data class BridgeEventBatchRequest(
     val schemaVersion: Int = 1,
     val campaignKey: CampaignKey,
-    val events: List<GameEvent>,
+    val events: List<BridgeEvent>,
 )

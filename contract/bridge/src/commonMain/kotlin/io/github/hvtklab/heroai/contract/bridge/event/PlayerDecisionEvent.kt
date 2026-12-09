@@ -9,4 +9,4 @@ import kotlinx.serialization.Serializable
 data class PlayerDecisionEvent(
     val commandId: CommandId,
     val choiceIndex: Int,
-) : GameEvent
+) : BridgeEvent

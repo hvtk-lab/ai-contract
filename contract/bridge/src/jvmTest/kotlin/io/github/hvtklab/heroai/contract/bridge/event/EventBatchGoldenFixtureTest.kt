@@ -15,7 +15,7 @@ import kotlin.test.Test
 class EventBatchGoldenFixtureTest {
     @Test
     fun eventBatchRequestMatchesGoldenFixture() {
-        val sample = EventBatchRequest(
+        val sample = BridgeEventBatchRequest(
             schemaVersion = 1,
             campaignKey = CampaignKey("a1b2c3d4e5f60708"),
             events = listOf(
@@ -61,13 +61,13 @@ class EventBatchGoldenFixtureTest {
             fileName = "event-batch-request.json",
             actual = sample,
             encode = { ContractJsonPretty.encodeToString(it) },
-            decode = { ContractJsonPretty.decodeFromString<EventBatchRequest>(it) },
+            decode = { ContractJsonPretty.decodeFromString<BridgeEventBatchRequest>(it) },
         )
     }
 
     @Test
     fun eventBatchAckResponseMatchesGoldenFixture() {
-        val sample = EventBatchAckResponse(
+        val sample = ServerEventAckResponse(
             accepted = true,
             processedEvents = 3,
             queuedCommands = 2,
@@ -77,7 +77,7 @@ class EventBatchGoldenFixtureTest {
             fileName = "event-batch-ack-response.json",
             actual = sample,
             encode = { ContractJsonPretty.encodeToString(it) },
-            decode = { ContractJsonPretty.decodeFromString<EventBatchAckResponse>(it) },
+            decode = { ContractJsonPretty.decodeFromString<ServerEventAckResponse>(it) },
         )
     }
 }

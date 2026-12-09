@@ -14,4 +14,4 @@ data class ShowNotificationCommand(
     val message: LocalizedText,
     val importance: NotificationImportance = NotificationImportance.DEFAULT,
     val subjectHeroId: HeroId? = null,
-) : BridgeCommand
+) : ServerCommand
