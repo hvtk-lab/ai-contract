@@ -64,4 +64,20 @@ class EventBatchGoldenFixtureTest {
             decode = { ContractJsonPretty.decodeFromString<EventBatchRequest>(it) },
         )
     }
+
+    @Test
+    fun eventBatchAckResponseMatchesGoldenFixture() {
+        val sample = EventBatchAckResponse(
+            accepted = true,
+            processedEvents = 3,
+            queuedCommands = 2,
+        )
+
+        assertMatchesGoldenFixture(
+            fileName = "event-batch-ack-response.json",
+            actual = sample,
+            encode = { ContractJsonPretty.encodeToString(it) },
+            decode = { ContractJsonPretty.decodeFromString<EventBatchAckResponse>(it) },
+        )
+    }
 }

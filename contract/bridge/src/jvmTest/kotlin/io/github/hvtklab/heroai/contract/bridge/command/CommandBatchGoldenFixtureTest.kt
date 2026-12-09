@@ -74,4 +74,20 @@ class CommandBatchGoldenFixtureTest {
             decode = { ContractJsonPretty.decodeFromString<CommandBatchResponse>(it) },
         )
     }
+
+    @Test
+    fun commandAckRequestMatchesGoldenFixture() {
+        val sample = CommandAckRequest(
+            schemaVersion = 1,
+            campaignKey = CampaignKey("a1b2c3d4e5f60708"),
+            commandIds = listOf(CommandId("cmd_001"), CommandId("cmd_002")),
+        )
+
+        assertMatchesGoldenFixture(
+            fileName = "command-ack-request.json",
+            actual = sample,
+            encode = { ContractJsonPretty.encodeToString(it) },
+            decode = { ContractJsonPretty.decodeFromString<CommandAckRequest>(it) },
+        )
+    }
 }
