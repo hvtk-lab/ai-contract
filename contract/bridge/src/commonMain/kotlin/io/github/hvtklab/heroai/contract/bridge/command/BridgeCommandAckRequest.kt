@@ -9,4 +9,6 @@ data class BridgeCommandAckRequest(
     val schemaVersion: Int = 1,
     val campaignKey: CampaignKey,
     val commandIds: List<CommandId>,
+    val sessionEpoch: Long? = null,
+    val appliedGameDay: Int? = null,
 )

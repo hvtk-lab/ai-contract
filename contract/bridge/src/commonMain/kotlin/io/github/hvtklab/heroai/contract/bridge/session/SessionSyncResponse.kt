@@ -8,4 +8,5 @@ data class SessionSyncResponse(
     val campaignKey: CampaignKey,
     val rewoundFromDay: Int? = null,
     val serverVersion: String,
+    val sessionEpoch: Long? = null,
 )

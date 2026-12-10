@@ -11,4 +11,5 @@ data class SessionSyncRequest(
     val campaign: CampaignRef,
     val currentDate: GameDate,
     val playerHero: HeroRef,
+    val sessionEpoch: Long? = null,
 )

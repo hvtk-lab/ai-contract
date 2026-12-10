@@ -15,5 +15,6 @@
         "heroId": "hero_caocao",
         "name": "Cao Cao",
         "factionId": "faction_wei"
-    }
+    },
+    "sessionEpoch": 1790000000000
 }

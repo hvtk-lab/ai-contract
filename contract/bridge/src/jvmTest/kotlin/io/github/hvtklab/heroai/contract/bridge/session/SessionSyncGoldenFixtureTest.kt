@@ -28,6 +28,7 @@ class SessionSyncGoldenFixtureTest {
                 name = "Cao Cao",
                 factionId = FactionId("faction_wei"),
             ),
+            sessionEpoch = 1_790_000_000_000,
         )
 
         assertMatchesGoldenFixture(
@@ -44,6 +45,7 @@ class SessionSyncGoldenFixtureTest {
             campaignKey = CampaignKey("a1b2c3d4e5f60708"),
             rewoundFromDay = 68580,
             serverVersion = "0.1.0",
+            sessionEpoch = 1_790_000_000_000,
         )
 
         assertMatchesGoldenFixture(

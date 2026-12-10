@@ -83,6 +83,8 @@ class CommandBatchGoldenFixtureTest {
             schemaVersion = 1,
             campaignKey = CampaignKey("a1b2c3d4e5f60708"),
             commandIds = listOf(CommandId("cmd_001"), CommandId("cmd_002")),
+            sessionEpoch = 1_790_000_000_000,
+            appliedGameDay = 70_757,
         )
 
         assertMatchesGoldenFixture(

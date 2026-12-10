@@ -67,7 +67,14 @@
         {
             "type": "player_decision",
             "commandId": "cmd_004",
-            "choiceIndex": 0
+            "choiceIndex": 0,
+            "date": {
+                "year": 190,
+                "month": 3,
+                "day": 15
+            }
         }
-    ]
+    ],
+    "sessionEpoch": 1790000000000,
+    "batchSequence": 1
 }
