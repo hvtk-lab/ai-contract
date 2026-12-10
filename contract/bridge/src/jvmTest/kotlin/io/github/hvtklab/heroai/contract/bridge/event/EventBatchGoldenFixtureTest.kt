@@ -3,6 +3,7 @@ package io.github.hvtklab.heroai.contract.bridge.event
 import io.github.hvtklab.heroai.contract.ContractJsonPretty
 import io.github.hvtklab.heroai.contract.bridge.GoldenFixtureAssertions.assertMatchesGoldenFixture
 import io.github.hvtklab.heroai.contract.common.GameDate
+import io.github.hvtklab.heroai.contract.common.HeroGender
 import io.github.hvtklab.heroai.contract.common.HeroRelationType
 import io.github.hvtklab.heroai.contract.common.RelationMetrics
 import io.github.hvtklab.heroai.contract.common.id.CampaignKey
@@ -31,6 +32,8 @@ class EventBatchGoldenFixtureTest {
                             provinceId = ProvinceId("province_xu"),
                             nativePlayerMetrics = RelationMetrics(favor = 75),
                             playerRelation = HeroRelationType.SWORN_SIBLING,
+                            gender = HeroGender.MALE,
+                            age = 30,
                             traits = listOf("loyal", "brave"),
                             stats = HeroStats(
                                 leadership = 95,
@@ -41,6 +44,8 @@ class EventBatchGoldenFixtureTest {
                                 will = 93,
                             ),
                             merit = 14500,
+                            nativeRelations = mapOf(HeroId("hero_liubei") to HeroRelationType.SWORN_SIBLING),
+                            historicalAffinity = mapOf(HeroId("hero_liubei") to 8),
                         ),
                     ),
                 ),

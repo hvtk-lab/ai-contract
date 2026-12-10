@@ -72,6 +72,20 @@ public final class io/github/hvtklab/heroai/contract/common/GameDate$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class io/github/hvtklab/heroai/contract/common/HeroGender : java/lang/Enum {
+	public static final field Companion Lio/github/hvtklab/heroai/contract/common/HeroGender$Companion;
+	public static final field FEMALE Lio/github/hvtklab/heroai/contract/common/HeroGender;
+	public static final field MALE Lio/github/hvtklab/heroai/contract/common/HeroGender;
+	public static final field UNKNOWN Lio/github/hvtklab/heroai/contract/common/HeroGender;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/common/HeroGender;
+	public static fun values ()[Lio/github/hvtklab/heroai/contract/common/HeroGender;
+}
+
+public final class io/github/hvtklab/heroai/contract/common/HeroGender$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class io/github/hvtklab/heroai/contract/common/HeroPair {
 	public static final field Companion Lio/github/hvtklab/heroai/contract/common/HeroPair$Companion;
 	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V

@@ -23,6 +23,8 @@
                         "approval": 0
                     },
                     "playerRelation": "SWORN_SIBLING",
+                    "gender": "MALE",
+                    "age": 30,
                     "traits": [
                         "loyal",
                         "brave"
@@ -36,7 +38,14 @@
                         "will": 93
                     },
                     "isCivil": false,
-                    "merit": 14500
+                    "merit": 14500,
+                    "nativeRelations": {
+                        "hero_liubei": "SWORN_SIBLING"
+                    },
+                    "historicalAffinity": {
+                        "hero_liubei": 8
+                    },
+                    "isPlayerCrush": false
                 }
             ]
         },

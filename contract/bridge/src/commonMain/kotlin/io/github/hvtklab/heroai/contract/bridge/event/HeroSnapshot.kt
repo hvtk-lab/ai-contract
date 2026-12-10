@@ -1,5 +1,6 @@
 package io.github.hvtklab.heroai.contract.bridge.event
 
+import io.github.hvtklab.heroai.contract.common.HeroGender
 import io.github.hvtklab.heroai.contract.common.HeroRelationType
 import io.github.hvtklab.heroai.contract.common.RelationMetrics
 import io.github.hvtklab.heroai.contract.common.id.CityId
@@ -17,8 +18,17 @@ data class HeroSnapshot(
     val provinceId: ProvinceId? = null,
     val nativePlayerMetrics: RelationMetrics = RelationMetrics(),
     val playerRelation: HeroRelationType = HeroRelationType.STRANGER,
+    val gender: HeroGender = HeroGender.UNKNOWN,
+    val age: Int? = null,
     val traits: List<String> = emptyList(),
     val stats: HeroStats = HeroStats(),
     val isCivil: Boolean = false,
     val merit: Int = 0,
-)
+    val nativeRelations: Map<HeroId, HeroRelationType> = emptyMap(),
+    val historicalAffinity: Map<HeroId, Int> = emptyMap(),
+    val isPlayerCrush: Boolean = false,
+) {
+    init {
+        require(age == null || age >= 0) { "age must be non-negative" }
+    }
+}
