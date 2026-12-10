@@ -59,8 +59,11 @@ class EventBatchGoldenFixtureTest {
                 PlayerDecisionEvent(
                     commandId = CommandId("cmd_004"),
                     choiceIndex = 0,
+                    date = GameDate(year = 190, month = 3, day = 15),
                 ),
             ),
+            sessionEpoch = 1_790_000_000_000,
+            batchSequence = 1,
         )
 
         assertMatchesGoldenFixture(

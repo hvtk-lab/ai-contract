@@ -32,17 +32,21 @@ public final class io/github/hvtklab/heroai/contract/bridge/command/AdjustRelati
 
 public final class io/github/hvtklab/heroai/contract/bridge/command/BridgeCommandAckRequest {
 	public static final field Companion Lio/github/hvtklab/heroai/contract/bridge/command/BridgeCommandAckRequest$Companion;
-	public synthetic fun <init> (ILjava/lang/String;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (ILjava/lang/String;Ljava/util/List;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (ILjava/lang/String;Ljava/util/List;Ljava/lang/Long;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (ILjava/lang/String;Ljava/util/List;Ljava/lang/Long;Ljava/lang/Integer;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()I
 	public final fun component2-gF6BM2s ()Ljava/lang/String;
 	public final fun component3 ()Ljava/util/List;
-	public final fun copy-5-VYuvA (ILjava/lang/String;Ljava/util/List;)Lio/github/hvtklab/heroai/contract/bridge/command/BridgeCommandAckRequest;
-	public static synthetic fun copy-5-VYuvA$default (Lio/github/hvtklab/heroai/contract/bridge/command/BridgeCommandAckRequest;ILjava/lang/String;Ljava/util/List;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/command/BridgeCommandAckRequest;
+	public final fun component4 ()Ljava/lang/Long;
+	public final fun component5 ()Ljava/lang/Integer;
+	public final fun copy-N9bOpks (ILjava/lang/String;Ljava/util/List;Ljava/lang/Long;Ljava/lang/Integer;)Lio/github/hvtklab/heroai/contract/bridge/command/BridgeCommandAckRequest;
+	public static synthetic fun copy-N9bOpks$default (Lio/github/hvtklab/heroai/contract/bridge/command/BridgeCommandAckRequest;ILjava/lang/String;Ljava/util/List;Ljava/lang/Long;Ljava/lang/Integer;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/command/BridgeCommandAckRequest;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAppliedGameDay ()Ljava/lang/Integer;
 	public final fun getCampaignKey-gF6BM2s ()Ljava/lang/String;
 	public final fun getCommandIds ()Ljava/util/List;
 	public final fun getSchemaVersion ()I
+	public final fun getSessionEpoch ()Ljava/lang/Long;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -264,17 +268,21 @@ public final class io/github/hvtklab/heroai/contract/bridge/event/BridgeEvent$Co
 
 public final class io/github/hvtklab/heroai/contract/bridge/event/BridgeEventBatchRequest {
 	public static final field Companion Lio/github/hvtklab/heroai/contract/bridge/event/BridgeEventBatchRequest$Companion;
-	public synthetic fun <init> (ILjava/lang/String;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (ILjava/lang/String;Ljava/util/List;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (ILjava/lang/String;Ljava/util/List;Ljava/lang/Long;Ljava/lang/Long;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (ILjava/lang/String;Ljava/util/List;Ljava/lang/Long;Ljava/lang/Long;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()I
 	public final fun component2-gF6BM2s ()Ljava/lang/String;
 	public final fun component3 ()Ljava/util/List;
-	public final fun copy-5-VYuvA (ILjava/lang/String;Ljava/util/List;)Lio/github/hvtklab/heroai/contract/bridge/event/BridgeEventBatchRequest;
-	public static synthetic fun copy-5-VYuvA$default (Lio/github/hvtklab/heroai/contract/bridge/event/BridgeEventBatchRequest;ILjava/lang/String;Ljava/util/List;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/event/BridgeEventBatchRequest;
+	public final fun component4 ()Ljava/lang/Long;
+	public final fun component5 ()Ljava/lang/Long;
+	public final fun copy-N9bOpks (ILjava/lang/String;Ljava/util/List;Ljava/lang/Long;Ljava/lang/Long;)Lio/github/hvtklab/heroai/contract/bridge/event/BridgeEventBatchRequest;
+	public static synthetic fun copy-N9bOpks$default (Lio/github/hvtklab/heroai/contract/bridge/event/BridgeEventBatchRequest;ILjava/lang/String;Ljava/util/List;Ljava/lang/Long;Ljava/lang/Long;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/event/BridgeEventBatchRequest;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBatchSequence ()Ljava/lang/Long;
 	public final fun getCampaignKey-gF6BM2s ()Ljava/lang/String;
 	public final fun getEvents ()Ljava/util/List;
 	public final fun getSchemaVersion ()I
+	public final fun getSessionEpoch ()Ljava/lang/Long;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -422,14 +430,17 @@ public final class io/github/hvtklab/heroai/contract/bridge/event/HeroStats$Comp
 
 public final class io/github/hvtklab/heroai/contract/bridge/event/PlayerDecisionEvent : io/github/hvtklab/heroai/contract/bridge/event/BridgeEvent {
 	public static final field Companion Lio/github/hvtklab/heroai/contract/bridge/event/PlayerDecisionEvent$Companion;
-	public synthetic fun <init> (Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;ILio/github/hvtklab/heroai/contract/common/GameDate;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;ILio/github/hvtklab/heroai/contract/common/GameDate;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-JMVCCy4 ()Ljava/lang/String;
 	public final fun component2 ()I
-	public final fun copy-VO2pn6o (Ljava/lang/String;I)Lio/github/hvtklab/heroai/contract/bridge/event/PlayerDecisionEvent;
-	public static synthetic fun copy-VO2pn6o$default (Lio/github/hvtklab/heroai/contract/bridge/event/PlayerDecisionEvent;Ljava/lang/String;IILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/event/PlayerDecisionEvent;
+	public final fun component3 ()Lio/github/hvtklab/heroai/contract/common/GameDate;
+	public final fun copy-Pde72qw (Ljava/lang/String;ILio/github/hvtklab/heroai/contract/common/GameDate;)Lio/github/hvtklab/heroai/contract/bridge/event/PlayerDecisionEvent;
+	public static synthetic fun copy-Pde72qw$default (Lio/github/hvtklab/heroai/contract/bridge/event/PlayerDecisionEvent;Ljava/lang/String;ILio/github/hvtklab/heroai/contract/common/GameDate;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/event/PlayerDecisionEvent;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getChoiceIndex ()I
 	public final fun getCommandId-JMVCCy4 ()Ljava/lang/String;
+	public final fun getDate ()Lio/github/hvtklab/heroai/contract/common/GameDate;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -483,19 +494,21 @@ public final class io/github/hvtklab/heroai/contract/bridge/event/ServerEventAck
 
 public final class io/github/hvtklab/heroai/contract/bridge/session/SessionSyncRequest {
 	public static final field Companion Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncRequest$Companion;
-	public fun <init> (ILio/github/hvtklab/heroai/contract/common/CampaignRef;Lio/github/hvtklab/heroai/contract/common/GameDate;Lio/github/hvtklab/heroai/contract/common/HeroRef;)V
-	public synthetic fun <init> (ILio/github/hvtklab/heroai/contract/common/CampaignRef;Lio/github/hvtklab/heroai/contract/common/GameDate;Lio/github/hvtklab/heroai/contract/common/HeroRef;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (ILio/github/hvtklab/heroai/contract/common/CampaignRef;Lio/github/hvtklab/heroai/contract/common/GameDate;Lio/github/hvtklab/heroai/contract/common/HeroRef;Ljava/lang/Long;)V
+	public synthetic fun <init> (ILio/github/hvtklab/heroai/contract/common/CampaignRef;Lio/github/hvtklab/heroai/contract/common/GameDate;Lio/github/hvtklab/heroai/contract/common/HeroRef;Ljava/lang/Long;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()I
 	public final fun component2 ()Lio/github/hvtklab/heroai/contract/common/CampaignRef;
 	public final fun component3 ()Lio/github/hvtklab/heroai/contract/common/GameDate;
 	public final fun component4 ()Lio/github/hvtklab/heroai/contract/common/HeroRef;
-	public final fun copy (ILio/github/hvtklab/heroai/contract/common/CampaignRef;Lio/github/hvtklab/heroai/contract/common/GameDate;Lio/github/hvtklab/heroai/contract/common/HeroRef;)Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncRequest;
-	public static synthetic fun copy$default (Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncRequest;ILio/github/hvtklab/heroai/contract/common/CampaignRef;Lio/github/hvtklab/heroai/contract/common/GameDate;Lio/github/hvtklab/heroai/contract/common/HeroRef;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncRequest;
+	public final fun component5 ()Ljava/lang/Long;
+	public final fun copy (ILio/github/hvtklab/heroai/contract/common/CampaignRef;Lio/github/hvtklab/heroai/contract/common/GameDate;Lio/github/hvtklab/heroai/contract/common/HeroRef;Ljava/lang/Long;)Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncRequest;
+	public static synthetic fun copy$default (Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncRequest;ILio/github/hvtklab/heroai/contract/common/CampaignRef;Lio/github/hvtklab/heroai/contract/common/GameDate;Lio/github/hvtklab/heroai/contract/common/HeroRef;Ljava/lang/Long;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncRequest;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getCampaign ()Lio/github/hvtklab/heroai/contract/common/CampaignRef;
 	public final fun getCurrentDate ()Lio/github/hvtklab/heroai/contract/common/GameDate;
 	public final fun getPlayerHero ()Lio/github/hvtklab/heroai/contract/common/HeroRef;
 	public final fun getSchemaVersion ()I
+	public final fun getSessionEpoch ()Ljava/lang/Long;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -517,17 +530,19 @@ public final class io/github/hvtklab/heroai/contract/bridge/session/SessionSyncR
 
 public final class io/github/hvtklab/heroai/contract/bridge/session/SessionSyncResponse {
 	public static final field Companion Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncResponse$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/Long;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/Long;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-gF6BM2s ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/Integer;
 	public final fun component3 ()Ljava/lang/String;
-	public final fun copy-SJ5YsqI (Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;)Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncResponse;
-	public static synthetic fun copy-SJ5YsqI$default (Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncResponse;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncResponse;
+	public final fun component4 ()Ljava/lang/Long;
+	public final fun copy-6Bkh1WU (Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/Long;)Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncResponse;
+	public static synthetic fun copy-6Bkh1WU$default (Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncResponse;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/Long;ILjava/lang/Object;)Lio/github/hvtklab/heroai/contract/bridge/session/SessionSyncResponse;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getCampaignKey-gF6BM2s ()Ljava/lang/String;
 	public final fun getRewoundFromDay ()Ljava/lang/Integer;
 	public final fun getServerVersion ()Ljava/lang/String;
+	public final fun getSessionEpoch ()Ljava/lang/Long;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }

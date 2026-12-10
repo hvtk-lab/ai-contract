@@ -1,5 +1,6 @@
 {
     "campaignKey": "a1b2c3d4e5f60708",
     "rewoundFromDay": 68580,
-    "serverVersion": "0.1.0"
+    "serverVersion": "0.1.0",
+    "sessionEpoch": 1790000000000
 }

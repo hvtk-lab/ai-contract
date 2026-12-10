@@ -8,4 +8,6 @@ data class BridgeEventBatchRequest(
     val schemaVersion: Int = 1,
     val campaignKey: CampaignKey,
     val events: List<BridgeEvent>,
+    val sessionEpoch: Long? = null,
+    val batchSequence: Long? = null,
 )

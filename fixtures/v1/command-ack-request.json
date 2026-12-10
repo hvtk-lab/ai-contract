@@ -4,5 +4,7 @@
     "commandIds": [
         "cmd_001",
         "cmd_002"
-    ]
+    ],
+    "sessionEpoch": 1790000000000,
+    "appliedGameDay": 70757
 }
