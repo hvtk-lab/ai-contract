@@ -1,6 +1,7 @@
 package io.github.hvtklab.heroai.contract.dashboard
 
 import io.github.hvtklab.heroai.contract.common.GameDate
+import io.github.hvtklab.heroai.contract.common.i18n.LocalizedText
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -9,4 +10,5 @@ data class SocialEventDto(
     val date: GameDate,
     val category: String,
     val description: String,
+    val localizedDescription: LocalizedText? = null,
 )
