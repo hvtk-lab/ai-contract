@@ -1,0 +1,77 @@
+name: Publish Contract Packages
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'New version from main (e.g. 1.2.3)'
+        required: true
+        type: string
+
+concurrency:
+  group: publish-${{ inputs.version && format('v{0}', inputs.version) || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      packages: write
+      attestations: write
+      id-token: write
+    steps:
+      - name: Checkout code and release history
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Validate release version and commit
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            [[ "$GITHUB_REF" == refs/heads/main ]] || { echo "::error::Select main"; exit 1; }
+            version="$INPUT_VERSION"
+          else
+            version="${GITHUB_REF_NAME#v}"
+          fi
+          if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[a-zA-Z0-9.-]+)?$ ]]; then
+            echo "::error::Expected X.Y.Z with an optional prerelease suffix"
+            exit 1
+          fi
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+          if git tag --list "v$version" | grep -q .; then
+            [[ "$(git rev-parse "refs/tags/v$version^{commit}")" == "$GITHUB_SHA" ]] || exit 1
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: temurin
+          cache: gradle
+
+      - name: Verify contracts, Maven Local publications and fixtures
+        run: ./scripts/verify.sh clean
+
+      - name: Attest the Bridge fixture ZIP
+        uses: actions/attest@v4
+        with:
+          subject-path: build/verification/fixtures-${{ env.VERSION }}.zip
+
+      - name: Publish Kotlin modules to GitHub Packages
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: ./gradlew publish -Pversion="$VERSION" --no-daemon
+
+      - name: Release verified fixtures for Bridge
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$VERSION" "build/verification/fixtures-$VERSION.zip" \
+            --target "$GITHUB_SHA" --generate-notes

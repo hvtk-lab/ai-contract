@@ -19,8 +19,12 @@ subprojects {
         apply(plugin = "maven-publish")
         extensions.configure<PublishingExtension> {
             repositories.maven {
-                name = "staging"
-                url = rootProject.layout.buildDirectory.dir("staging/maven").get().asFile.toURI()
+                name = "GitHubPackages"
+                url = uri("https://maven.pkg.github.com/hvtk-lab/hero-ai-contract")
+                credentials {
+                    username = providers.environmentVariable("GITHUB_ACTOR").orNull
+                    password = providers.environmentVariable("GITHUB_TOKEN").orNull
+                }
             }
         }
     }

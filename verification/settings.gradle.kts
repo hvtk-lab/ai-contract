@@ -3,7 +3,7 @@ rootProject.name = "contract-consumer"
 dependencyResolutionManagement {
     repositories {
         exclusiveContent {
-            forRepository { maven { url = uri("../build/extracted/maven") } }
+            forRepository { maven { url = uri("../build/verification/maven") } }
             filter { includeGroup("io.github.hvtklab.heroai.contract") }
         }
         mavenCentral()
