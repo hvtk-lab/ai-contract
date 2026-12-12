@@ -14,4 +14,18 @@ version = contractVersion
 subprojects {
     group = rootProject.group
     version = rootProject.version
+
+    pluginManager.withPlugin("org.jetbrains.kotlin.multiplatform") {
+        apply(plugin = "maven-publish")
+        extensions.configure<PublishingExtension> {
+            repositories.maven {
+                name = "GitHubPackages"
+                url = uri("https://maven.pkg.github.com/hvtk-lab/hero-ai-contract")
+                credentials {
+                    username = providers.environmentVariable("GITHUB_ACTOR").orNull
+                    password = providers.environmentVariable("GITHUB_TOKEN").orNull
+                }
+            }
+        }
+    }
 }
