@@ -14,4 +14,14 @@ version = contractVersion
 subprojects {
     group = rootProject.group
     version = rootProject.version
+
+    pluginManager.withPlugin("org.jetbrains.kotlin.multiplatform") {
+        apply(plugin = "maven-publish")
+        extensions.configure<PublishingExtension> {
+            repositories.maven {
+                name = "staging"
+                url = rootProject.layout.buildDirectory.dir("staging/maven").get().asFile.toURI()
+            }
+        }
+    }
 }
